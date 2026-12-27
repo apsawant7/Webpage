@@ -1,319 +1,179 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Amit Sawant | Product and commercialization advisor</title>
+<meta name="description" content="Dr. Amit Sawant advises startups, research teams and established companies on product strategy, go-to-market and commercialization in health tech, deep tech, data and AI.">
+<link rel="canonical" href="https://apsawant7.github.io/Webpage/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dr. Amit Sawant | Product and commercialization advisor">
+<meta property="og:description" content="Product strategy, go-to-market and commercialization advice for startups, research teams and established companies.">
+<meta property="og:url" content="https://apsawant7.github.io/Webpage/">
+<meta property="og:image" content="https://apsawant7.github.io/Webpage/images/share-card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="images/logo-mark.png">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FZZNMNXYVT"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-FZZNMNXYVT');
 </script>
-    
-<link rel="icon" type="image/png" href="images/Sawant_Group_LLC_logo_whiteS2.png">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta charset="UTF-8">
-<title>Dr. Amit Sawant – Home</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-
-<style>
-  /* Added to the desktop styles */
-.header-text {
-    display: flex;
-    flex-direction: column;
-}
-
-.tagline {
-    font-size: 14px;
-    font-weight: 400;
-    color: var(--logo-gold); /* Uses your existing gold branding */
-    margin-top: 2px;
-    letter-spacing: 0.5px;
-    font-style: italic;
-    opacity: 0.9;
-}
-
-/* Added to the @media (max-width: 768px) block */
-.tagline {
-    font-size: 12px !important; 
-}
-  
-    /* --- MOBILE RESPONSIVENESS --- */
-@media (max-width: 768px) {
-    .container {
-        width: 90%;          /* Uses percentage instead of fixed pixels */
-        padding: 20px;       /* Reduces padding for smaller screens */
-        margin: 20px auto;
-    }
-
-    img {
-        width: 100% !important; /* Forces images to shrink to fit the screen */
-        height: auto;
-    }
-
-    header h1 {
-        font-size: 18px;     /* Scales down text for the phone screen */
-    }
-
-    nav {
-        flex-wrap: wrap;     /* Allows menu items to wrap to a new line */
-    }
-
-    nav a {
-        padding: 10px;
-        font-size: 11px;
-    }
-}
-    :root {
-        --logo-blue: #003366;      /* Primary Navy from Logo */
-        --logo-gold: #FFD700;      /* Primary Gold from Logo */
-        --midnight-slate: #1B2631; /* Blue-based Neutral */
-        --bg-subtle: #F8FAFC;      /* Light background */
-        --text-dark: #2C3E50;      /* Softened dark text */
-    }
-
-    body {
-        margin: 0;
-        font-family: 'Plus Jakarta Sans', sans-serif;
-        background: var(--bg-subtle);
-        color: var(--text-dark);
-        line-height: 1.6;
-    }
-
-    /* --- BRANDED TIGHTER BANNER --- */
-    header {
-        background: linear-gradient(135deg, #001f3f 0%, var(--logo-blue) 100%);
-        color: white;
-        padding: 12px 5%;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        border-bottom: 4px solid var(--logo-gold);
-    }
-
-    .brand-area {
-        display: flex;
-        align-items: center;
-        gap: 15px;
-    }
-
-    .logo-container {
-        background: white;
-        padding: 4px;
-        border-radius: 4px;
-        display: flex;
-        align-items: center;
-        box-shadow: 0 2px 8px rgba(0,0,0,0.2);
-    }
-
-    .logo-img {
-        height: 40px;
-        width: auto;
-    }
-
-    header h1 {
-        margin: 0;
-        font-size: 20px;
-        font-weight: 700;
-        letter-spacing: -0.3px;
-    }
-
-    /* --- SLEEK NAV BAR --- */
-    nav {
-        background: var(--midnight-slate);
-        padding: 0 5%;
-        display: flex;
-        justify-content: center;
-        position: sticky;
-        top: 0;
-        z-index: 1000;
-        box-shadow: 0 4px 10px rgba(0,0,0,0.15);
-    }
-
-    nav a {
-        color: #ced4da;
-        padding: 14px 20px;
-        text-decoration: none;
-        font-weight: 600;
-        font-size: 13px;
-        transition: all 0.3s ease;
-        text-transform: uppercase;
-        letter-spacing: 0.8px;
-    }
-
-    nav a:hover {
-        color: var(--logo-gold);
-        background: rgba(255, 255, 255, 0.05);
-    }
-
-    nav a.active {
-        color: white;
-        border-bottom: 3px solid var(--logo-gold);
-    }
-
-    /* --- CONTENT AREA --- */
-    .container {
-        max-width: 1000px;
-        margin: 40px auto;
-        background: white;
-        padding: 40px;
-        border-radius: 12px;
-        box-shadow: 0 4px 20px rgba(0,0,0,0.05);
-    }
-
-    h3 {
-        color: var(--logo-blue);
-        border-bottom: 2px solid #edf2f7;
-        padding-bottom: 8px;
-        margin-top: 35px;
-        font-size: 22px;
-    }
-
-    ul {
-        padding-left: 20px;
-        list-style-type: square;
-    }
-
-    li {
-        margin-bottom: 12px;
-    }
-
-    a {
-        color: var(--logo-blue);
-        text-decoration: none;
-        font-weight: 600;
-    }
-
-    a:hover {
-        text-decoration: underline;
-    }
-
-    /* --- SOCIAL MEDIA ICONS (ALIGNED CLOSELY) --- */
-    .social-table {
-        width: auto; /* Shrink table to fit icons */
-        margin-top: 20px;
-        border-collapse: collapse;
-    }
-
-    .social-table td {
-        padding: 0 8px 0 0; /* Minimal spacing between icons */
-        text-align: left;
-    }
-
-    img {
-        max-width: 100%;
-        height: auto;
-        border-radius: 8px;
-    }
-
-    .social-link img {
-        transition: transform 0.2s;
-        border-radius: 4px;
-        display: block;
-    }
-
-    .social-link img:hover {
-        transform: scale(1.1);
-    }
-
-    footer {
-        background: var(--midnight-slate);
-        color: #a0aec0;
-        padding: 40px 20px;
-        text-align: center;
-        font-size: 12px;
-        border-top: 4px solid var(--logo-gold);
-    }
-
-    footer strong {
-        color: white;
-    }
-</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Amit Sawant","honorificPrefix":"Dr.","jobTitle":"Product and commercialization advisor","url":"https://apsawant7.github.io/Webpage/","image":"https://apsawant7.github.io/Webpage/images/share-card.jpg","worksFor":{"@type":"Organization","name":"Sawant Group LLC"},"alumniOf":["The Wharton School, University of Pennsylvania","North Carolina State University","Veermata Jijabai Technological Institute"],"sameAs":["https://www.linkedin.com/in/apsawant/","https://x.com/apsawant","https://substack.com/@apsawant19"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <header>
-    <div class="brand-area">
-        <div class="logo-container">
-            <img src="images/Sawant_Group_logo.PNG" alt="Sawant Group Logo" class="logo-img">
-        </div>
-        <div class="header-text">
-            <h1>Dr. Amit Sawant</h1>
-            <span class="tagline">"Improving Lives through Data and Innovation"</span>
-        </div>
+  <div class="in">
+    <a class="brand" href="index.html"><img src="images/logo-mark.png" alt="Sawant Group" width="38" height="38"><span>Dr. Amit Sawant<q>Improving Lives through Data and Innovation</q></span></a>
+    <nav class="wide" aria-label="Main"><a href="Advisory_Services.html">Services</a><a href="Portfolio.html">Portfolio</a><a href="Leadership.html">Leadership</a><a href="Publications.html">Publications</a><a href="Resources.html">Resources</a><a href="About.html">About</a></nav>
+    <a class="btn" href="https://calendly.com/apsawant">Book a Call</a>
+    <details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="index.html">Home</a><a href="Advisory_Services.html">Services</a><a href="Portfolio.html">Portfolio</a><a href="Leadership.html">Leadership</a><a href="Publications.html">Publications</a><a href="Resources.html">Resources</a><a href="About.html">About</a></nav></details>
+  </div>
 </header>
 
-<nav>
-    <a href="index.html" class="active">Home</a>
-    <a href="Advisory_Services.html">Advisory Services</a>
-    <a href="Portfolio.html">Portfolio</a>
-    <a href="Leadership.html">Leadership</a>
-    <a href="Publications.html">Publications</a>
-    <a href="Resources.html">Resources</a>
-</nav>
+<main>
+<section class="hero">
+  <div class="in">
+    <div class="hero-text">
+      <h1>I Help Teams Turn Deep Technology Into Products Customers Buy</h1>
+      <p>I'm Dr. Amit Sawant, a product executive, three-time founder and entrepreneurship professor. I advise startups, research teams and established companies on what to build, who will pay for it and how to bring it to market.</p>
+      <div class="act"><a class="btn" href="https://calendly.com/apsawant">Book a Call</a><a href="mailto:apsawant@gmail.com">apsawant@gmail.com</a></div>
+    </div>
+    <div class="hero-pic"><img src="images/amit-portrait.webp" alt="Portrait of Dr. Amit Sawant" width="1000" height="1020"></div>
+  </div>
+</section>
 
-<div class="container">
+<section class="names" aria-label="Product leadership">
+  <div class="in"><span>Product leadership at</span><b>NetApp</b><b>Riverbed</b><b>Dell Technologies</b><b>Somatix</b></div>
+</section>
 
-<p>
-        <img src="images/Amit_Sawant.JPG" width="200" align="left" style="margin-right:20px;">
-        <b>Business & Product Leader  |  3x Founder  |  Entrepreneurship Professor  |  The “DATA” Guy</b><br><br>
-        I am a visionary, award‑winning business and product leader with deep expertise in AI/ML, analytics, IoT, data visualization, and enterprise systems. My work spans high‑tech, healthtech, agtech, and real estate, enabling cross‑industry insight that consistently drives transformative outcomes.
-</p>
-<p>
-As <b>Professor of Practice in Entrepreneurship</b> at NC State University, I teach undergraduate and graduate courses, mentor emerging founders, and lead the Agribusiness Entrepreneurship Program, helping students and industry partners translate innovation into real‑world impact. I also serve as Entrepreneur in Residence at <b>NCInnovation</b> and <b>Innovate Carolina</b>, where I guide commercialization strategy for HealthTech, Life Sciences, and deep‑tech innovations across North Carolina’s research ecosystem.
-</p>
-<p>
-Previously, as Chief Product & Operating Officer at Somatix, I led product, business, and corporate strategy, securing acceptance into elite accelerator programs and winning the HLTH 2021 Startup Pitch competition. My earlier leadership roles at Dell, Riverbed, NetApp, TCS, and NC State included driving multimillion‑dollar product lines, launching award‑winning solutions, and establishing strategic partnerships such as NetApp’s collaboration with the NFL and Super Bowl XLVII.
-</p>
-<p>
-I actively mentor the next generation of leaders through premier organizations, including <a href="https://www.platohq.com/mentors/anit-sawant-879845115"> Plato</a>, <a href=“https://www.alchemistaccelerator.com/>Alchemist Accelerator</a>, <a href=“https://www.productcamprtp.org/meet-the-team>ProductCampRTP</a>, <a href=“https://productleague.com/>Product League</a>, and <a href="https://adplist.org/mentors/amit-sawant">ADPlist</a>. I provide strategic guidance to startups through <a href=“https://ncinnovation.org>NCInnovation</a>, <a href=“https://cednc.org/>Council for Entrepreneurial Development (CED)</a>, <a href="https://research.ncsu.edu/commercialization/nsf-i-corps/">NSF I-Corps</a>, <a href=“https://iitstartups.org/>IIT-Startups</a>, and <a href="https://vjti-tbi.in/mentors.php"> VJTI-TBI</a>, while delivering expert consulting to Fortune 500 clients through Coleman Research, GLG Insights, Third Bridge, Dialectica, Lynx, and <a href="https://pennpac.org/">PennPAC</a>. I serve on the Board of Directors and Executive Committee for the North Carolina Executive Roundtable Forum, influencing regional business strategy and economic development.
-</p>
-<p> I hold an M.B.A. from The Wharton School, University of Pennsylvania; a Ph.D. and M.S. in computer science (specialization in data analytics and visualization) from North Carolina State University; and a B.S. in computer science from Veermata Jijabai Technological Institute (VJTI). As a globally recognized thought leader, I’ve delivered 100+ keynotes and authored 35+ peer‑reviewed publications in premier venues, including IEEE Visualization, SuperComputing, and ACM Applied Perception. My visualization research has appeared on the covers of ACM Crossroads and IEEE VISSOFT.
-</p>
-
-    <h3>Downloads</h3>
-    <ul>
-        <li><b>Resume (short form): </b><a href="https://drive.google.com/file/d/1oIVs0-T108igyw2r2eaD8XfaFLmRlEQa/view">PDF</a></li>
-        <li><b>Resume (long form): </b><a href="https://drive.google.com/file/d/1o-V0BNc6GNOW6r1rDQLT0vtci6JlASB8/view">PDF</a></li>
-        <li><b>Executive Bio: </b><a href="https://drive.google.com/file/d/1L1D18avMCIn0MybkRB6WxgNkonFOx6mU/view">PDF</a></li>
-        <li><b>Intro Slides: </b><a href="https://drive.google.com/file/d/1ej07SwIB_mjoOg0tNXtUtBxWimZDOyDc/view">PDF</a></li>
+<section class="band" id="services">
+  <div class="in">
+    <div class="intro"><h2>Where I Can Help</h2>
+    <p class="lead">Most engagements start from one of these four situations. My deepest experience is in health tech, life sciences, data infrastructure and AI.</p>
+    <p class="more"><a href="Advisory_Services.html">See services in detail</a></p></div>
+    <ul class="svc">
+      <li>
+        <div><h3>You Have a Technology and Need a Market</h3><p class="who">Research Teams and University Spinouts</p></div>
+        <p>Customer discovery, market research, a first target segment, and a commercialization and grant funding strategy that reviewers and buyers can both follow.</p>
+        <p class="proof">Entrepreneur in Residence at NCInnovation and Innovate Carolina. Venture mentor for NSF I-Corps.</p>
+      </li>
+      <li>
+        <div><h3>You Have a Product and Need Traction</h3><p class="who">Startup Founders</p></div>
+        <p>Product-market fit, pricing, go-to-market strategy, business development, and preparation for investors and accelerators.</p>
+        <p class="proof">$15M+ raised and an 8-figure startup exit. Winner of the HLTH 2021 Startup Pitch competition with Somatix.</p>
+      </li>
+      <li>
+        <div><h3>You Have a Product Line and Need Growth</h3><p class="who">Established Companies</p></div>
+        <p>Portfolio strategy, new product introduction, competitive analysis, pricing, and practical uses of data and AI in products you already sell.</p>
+        <p class="proof">Product leadership at Dell, Riverbed and NetApp, covering 20+ major product launches across my career.</p>
+      </li>
+      <li>
+        <div><h3>You Need an Informed Outside View</h3><p class="who">Consulting Firms and Expert Networks</p></div>
+        <p>Expert calls, market and technology assessments, and keynotes on AI in healthcare, wearables, remote patient monitoring and enterprise data.</p>
+        <p class="proof">Expert consulting for Fortune 500 clients through GLG, Third Bridge, Coleman Research, Dialectica and Lynx.</p>
+      </li>
     </ul>
+  </div>
+</section>
 
-    <p>If you would like to have a conversation, schedule time on my calendar — <a href="https://calendly.com/apsawant">https://calendly.com/apsawant</a>.</p>
+<section class="band res" id="results">
+  <div class="in">
+    <h2>Results from Inside the Business</h2>
+    <dl class="bento">
+      <div class="xl"><dt>$2.4B+</dt><dd>in annual portfolio revenue managed</dd></div>
+      <div><dt>230%</dt><dd>year-over-year growth in hyper-converged infrastructure</dd></div>
+      <div><dt>20%+</dt><dd>market share growth in data protection</dd></div>
+      <div><dt>20+</dt><dd>startups advised, plus 5+ admissions to accelerators that accept 0.4–4% of applicants</dd></div>
+      <div><dt>100+</dt><dd>product managers, engineers and cross-functional staff led, across 12+ countries</dd></div>
+    </dl>
+  </div>
+</section>
 
-    <h3>News</h3>
-    <ul>
-        <li>Nov 2025 — Keynote: <a href="https://drive.google.com/file/d/13keT5afHKPS3SmaEviH7839JRmMy8Uuu">AI‑powered Predictive Care</a> at the <a href="https://gloriumtech.com/global-healthtech-summit-2025/">Health Tech 2025–2026 Summit</a></li>
-        <li>Sep 2025 — Keynote: <b>The Intelligent Edge</b> at <a href="https://www.ncciq.com/reshaped-2025">Reshaped 2025 (AI × Real Estate)</a></li>
-        <li>Apr 2025 — Selected as a member of the <a href="https://ncer.clubexpress.com">North Carolina Executive Roundtable</a></li>
-        <li>Press Release — <a href="https://www.newswire.com/news/somatix-and-roche-launch-an-only-of-its-kind-medication-compliance-22080749">Somatix & Roche Launch AI‑Enabled Medication Compliance Capability</a></li>
+<section class="band" id="work">
+  <div class="in">
+    <h2>Products I've Worked On</h2>
+    <ul class="work">
+      <li><div class="shot dark"><img src="images/work-imass.webp" alt="Side-by-side tissue scans comparing existing imaging with IR-MALDESI" loading="lazy"></div><h3><a href="https://imassinnovations.com/">iMass Innovations</a></h3><p>Mass spectrometry imaging that maps molecules in tissue, from NC State research.</p></li>
+      <li><div class="shot photo"><img src="images/work-arthrolax.webp" alt="Illustration of a runner with knee pain" loading="lazy"></div><h3><a href="https://arthrolax.com/">ArthroLax</a></h3><p>An AI-powered clinical arthrometer platform for knee health.</p></li>
+      <li><div class="shot "><img src="images/work-4dqpi.webp" alt="Three-dimensional height map of an evaporating alcohol droplet" loading="lazy"></div><h3><a href="https://rosporras.wixsite.com/mysite/portfolio">DynamiQ</a></h3><p>A compact 4D quantitative phase microscope, from UNC Charlotte.</p></li>
+      <li><div class="shot "><img src="images/work-somatix.webp" alt="Somatix SafeBeing wearable bands, phone app and dashboards" loading="lazy"></div><h3><a href="https://somatix.com/">Somatix SafeBeing</a></h3><p>Wearables and AI for remote patient monitoring, including a <a href="https://www.newswire.com/news/somatix-and-roche-launch-an-only-of-its-kind-medication-compliance-22080749">medication compliance launch with Roche</a>.</p></li>
     </ul>
+    <p class="more"><a href="Portfolio.html">See the full portfolio, including Dell, Riverbed and NetApp products</a></p>
+  </div>
+</section>
 
-    <img src="images/Countries_and_States_visited_2026.PNG">
-    <img src="images/Sports_Teams.PNG">
+<section class="band bg" id="background">
+  <div class="in">
+    <h2>From Engineer to Executive to Professor</h2>
+    <div class="bio">
+      <div>
+        <p>I started as an engineer and data visualization researcher, moved into product marketing and product management, and went on to run product and operations at a health-tech startup. That path lets me work with scientists, engineers, sales teams and boards in their own terms.</p>
+      </div>
+      <div>
+        <p>Today I am Professor of Practice in Entrepreneurship at NC State University, where I lead the Agribusiness Entrepreneurship Program, and Entrepreneur in Residence at NCInnovation and Innovate Carolina. Earlier, at NetApp, I helped establish its partnership with the NFL and Super Bowl XLVII.</p>
+      </div>
+    </div>
+    <ol class="line" style="list-style:none;padding:0;margin-bottom:0">
+      <li><span class="yr">1999–2000</span><b>TCS</b>Systems Architect</li>
+      <li><span class="yr">2002–2007</span><b>NC State</b>Data Visualization Scientist</li>
+      <li><span class="yr">2008–2014</span><b>NetApp</b>Product Marketing Leader</li>
+      <li><span class="yr">2014–2017</span><b>Riverbed</b>Product Management Leader</li>
+      <li><span class="yr">2017–2020</span><b>Dell Technologies</b>Head of Product Management</li>
+      <li><span class="yr">2021–2025</span><b>Somatix</b>Chief Product and Operating Officer</li>
+      <li><span class="yr">2025–now</span><b>NCInnovation and NC State</b>Entrepreneur in Residence, Professor</li>
+    </ol>
+    <p class="more"><a href="About.html">More about me, with education, mentoring and resume downloads</a></p>
+  </div>
+</section>
 
-    <h3>Social Media</h3>
-    <table>
-      <tr>
-        <td><a href="http://www.linkedin.com/company/sawant-group-llc/"><img src="images/Sawant_Group_logo.PNG" width="50"></a></td>
-        <td><a href="http://www.linkedin.com/in/apsawant/"><img src="images/linkedin_logo.jpg" width="50"></a></td>
-        <td><a href="https://x.com/apsawant"><img src="images/X_logo.PNG" width="50"></a></td>
-        <td><a href="https://instagram.com/apsawant19"><img src="images/Instagram_logo.PNG" width="50"></a></td>
-        <td><a href="https://www.youtube.com/channel/UC7LkyeZ5MqLxpZL9naMs4ZA"><img src="images/Podcast_logo.PNG" width="50"></a></td>
-        <td><a href="https://substack.com/@apsawant19"><img src="images/Sawant_POV.png" width="124"></a></td>
-        <td><a href="https://calendly.com/apsawant"><img src="images/calendly-logo.png" width="124"></a></td>
-      </tr>
-    </table>
+<section class="band" id="talks">
+  <div class="in talks">
+    <div>
+      <h2>Talks and Research</h2>
+      <p class="lead">I have given 100+ invited talks and published 35+ papers, articles and reports, with venues including IEEE Visualization, SuperComputing and ACM Applied Perception.</p>
+      <p class="more"><a href="Publications.html">Browse all talks and publications</a></p>
+    </div>
+    <ul>
+      <li><span>Nov 2025</span><div><b><a href="https://drive.google.com/file/d/13keT5afHKPS3SmaEviH7839JRmMy8Uuu">AI-powered Predictive Care</a></b>Keynote, <a href="https://gloriumtech.com/global-healthtech-summit-2025/">Health Tech 2025–2026 Summit</a></div></li>
+      <li><span>Sep 2025</span><div><b><a href="https://drive.google.com/file/d/11LxLVgtM8PyI96n5pPXL6wE3XYc7qr9M">The Intelligent Edge: AI in Real Estate</a></b>Keynote, <a href="https://www.ncciq.com/reshaped-2025">Reshaped 2025</a></div></li>
+      <li><span>2024</span><div><b><a href="https://www.youtube.com/watch?v=140TsCnIqCI&amp;t=10770s">How Generative AI Is and Will Revolutionize Healthcare</a></b>Video, Health Tech 2024–2025 Summit</div></li>
+      <li><span>2022</span><div><b><a href="https://www.dropbox.com/s/91cniuawoup8pzw/HFSL_Clinics_in_Medicine_2022_paper.pdf">AI-Powered Remote Patient Monitoring in Senior Living: A Pilot Study</a></b>Journal article, Clinics in Medicine</div></li>
+    </ul>
+  </div>
+</section>
 
-    <p>My <a href="http://www.oakland.edu/enp/">Erdős Number</a> is 4.</p>
-
-</div>
+<section class="band go" id="contact">
+  <div class="in">
+    <div>
+      <h2>Tell Me What You're Trying to Bring to Market</h2>
+      <p class="lead">Pick a time that suits you, or send a short note about your product, your stage and the decision in front of you.</p>
+    </div>
+      <div class="act"><a class="btn" href="https://calendly.com/apsawant">Book a Call</a><a href="mailto:apsawant@gmail.com">apsawant@gmail.com</a></div>
+    <ol>
+      <li><div><b>We Talk</b>You describe the problem, and I tell you whether I'm the right person for it.</div></li>
+      <li><div><b>We Agree the Scope</b>Goals, deliverables and timing are settled in writing before work begins.</div></li>
+      <li><div><b>We Do the Work</b>You get clear recommendations your team can act on.</div></li>
+    </ol>
+  </div>
+</section>
+</main>
 
 <footer>
-    © Dr. Amit Sawant — Webpage
+  <div class="in">
+    <nav aria-label="Footer"><a href="index.html">Home</a><a href="Advisory_Services.html">Services</a><a href="Portfolio.html">Portfolio</a><a href="Leadership.html">Leadership</a><a href="Publications.html">Publications</a><a href="Resources.html">Resources</a><a href="About.html">About</a></nav>
+    <nav aria-label="Social"><a href="https://www.linkedin.com/in/apsawant/">LinkedIn</a><a href="https://www.linkedin.com/company/sawant-group-llc/">Sawant Group</a><a href="https://substack.com/@apsawant19">Substack</a><a href="https://www.youtube.com/channel/UC7LkyeZ5MqLxpZL9naMs4ZA">Podcast</a><a href="https://x.com/apsawant">X</a><a href="https://instagram.com/apsawant19">Instagram</a></nav>
+    <p>© 2026 Dr. Amit Sawant. Consulting is offered through Sawant Group LLC and is separate from my university and NCInnovation roles.</p>
+  </div>
 </footer>
-
 </body>
 </html>

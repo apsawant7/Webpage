@@ -1,290 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="icon" type="image/png" href="images/Sawant_Group_LLC_logo_whiteS2.png">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta charset="UTF-8">
-<title>Dr. Amit Sawant – Webpage</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-
-<style>
-    /* Added to the desktop styles */
-.header-text {
-    display: flex;
-    flex-direction: column;
-}
-
-.tagline {
-    font-size: 14px;
-    font-weight: 400;
-    color: var(--logo-gold); /* Uses your existing gold branding */
-    margin-top: 2px;
-    letter-spacing: 0.5px;
-    font-style: italic;
-    opacity: 0.9;
-}
-
-/* Added to the @media (max-width: 768px) block */
-.tagline {
-    font-size: 12px !important; 
-}
-    
-    /* --- MOBILE RESPONSIVENESS --- */
-@media (max-width: 768px) {
-    .container {
-        width: 90%;          /* Uses percentage instead of fixed pixels */
-        padding: 20px;       /* Reduces padding for smaller screens */
-        margin: 20px auto;
-    }
-
-    img {
-        width: 100% !important; /* Forces images to shrink to fit the screen */
-        height: auto;
-    }
-
-    header h1 {
-        font-size: 18px;     /* Scales down text for the phone screen */
-    }
-
-    nav {
-        flex-wrap: wrap;     /* Allows menu items to wrap to a new line */
-    }
-
-    nav a {
-        padding: 10px;
-        font-size: 11px;
-    }
-}
-    :root {
-        --logo-blue: #003366;      /* Primary Navy from Logo */
-        --logo-gold: #FFD700;      /* Primary Gold from Logo */
-        --midnight-slate: #1B2631; /* Blue-based Neutral */
-        --bg-subtle: #F8FAFC;      /* Light background */
-        --text-dark: #2C3E50;      /* Softened dark text */
-    }
-
-    body {
-        margin: 0;
-        font-family: 'Plus Jakarta Sans', sans-serif;
-        background: var(--bg-subtle);
-        color: var(--text-dark);
-        line-height: 1.6;
-    }
-
-    /* --- BRANDED TIGHTER BANNER --- */
-    header {
-        background: linear-gradient(135deg, #001f3f 0%, var(--logo-blue) 100%);
-        color: white;
-        padding: 12px 5%;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        border-bottom: 4px solid var(--logo-gold);
-    }
-
-    .brand-area {
-        display: flex;
-        align-items: center;
-        gap: 15px;
-    }
-
-    .logo-container {
-        background: white;
-        padding: 4px;
-        border-radius: 4px;
-        display: flex;
-        align-items: center;
-        box-shadow: 0 2px 8px rgba(0,0,0,0.2);
-    }
-
-    .logo-img {
-        height: 40px;
-        width: auto;
-    }
-
-    header h1 {
-        margin: 0;
-        font-size: 20px;
-        font-weight: 700;
-        letter-spacing: -0.3px;
-    }
-
-    /* --- SLEEK NAV BAR --- */
-    nav {
-        background: var(--midnight-slate);
-        padding: 0 5%;
-        display: flex;
-        justify-content: center;
-        position: sticky;
-        top: 0;
-        z-index: 1000;
-        box-shadow: 0 4px 10px rgba(0,0,0,0.15);
-    }
-
-    nav a {
-        color: #ced4da;
-        padding: 14px 20px;
-        text-decoration: none;
-        font-weight: 600;
-        font-size: 13px;
-        transition: all 0.3s ease;
-        text-transform: uppercase;
-        letter-spacing: 0.8px;
-    }
-
-    nav a:hover {
-        color: var(--logo-gold);
-        background: rgba(255, 255, 255, 0.05);
-    }
-
-    nav a.active {
-        color: white;
-        border-bottom: 3px solid var(--logo-gold);
-    }
-
-    /* --- CONTENT AREA --- */
-    .container {
-        max-width: 1000px;
-        margin: 40px auto;
-        background: white;
-        padding: 40px;
-        border-radius: 12px;
-        box-shadow: 0 4px 20px rgba(0,0,0,0.05);
-    }
-
-    h3 {
-        color: var(--logo-blue);
-        border-bottom: 2px solid #edf2f7;
-        padding-bottom: 8px;
-        margin-top: 35px;
-        font-size: 22px;
-    }
-
-    ul {
-        padding-left: 20px;
-        list-style-type: square;
-    }
-
-    li {
-        margin-bottom: 12px;
-    }
-
-    a {
-        color: var(--logo-blue);
-        text-decoration: none;
-        font-weight: 600;
-    }
-
-    a:hover {
-        text-decoration: underline;
-    }
-
-    /* --- SOCIAL MEDIA TABLE --- */
-    table {
-        width: 100%;
-        margin-top: 20px;
-        border-collapse: collapse;
-    }
-
-    td {
-        padding: 10px;
-        text-align: center;
-    }
-
-    img {
-        max-width: 100%;
-        height: auto;
-        border-radius: 8px;
-    }
-
-    .social-link img {
-        transition: transform 0.2s;
-        border-radius: 4px;
-    }
-
-    .social-link img:hover {
-        transform: scale(1.1);
-    }
-
-    footer {
-        background: var(--midnight-slate);
-        color: #a0aec0;
-        padding: 40px 20px;
-        text-align: center;
-        font-size: 12px;
-        border-top: 4px solid var(--logo-gold);
-    }
-
-    footer strong {
-        color: white;
-    }
-</style>
+<title>Advisory services | Dr. Amit Sawant</title>
+<meta name="description" content="Commercialization, product strategy, go-to-market and leadership coaching for startups, research teams and established companies.">
+<link rel="canonical" href="https://apsawant7.github.io/Webpage/Advisory_Services.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Advisory services | Dr. Amit Sawant">
+<meta property="og:description" content="Commercialization, product strategy, go-to-market and leadership coaching for startups, research teams and established companies.">
+<meta property="og:url" content="https://apsawant7.github.io/Webpage/Advisory_Services.html">
+<meta property="og:image" content="https://apsawant7.github.io/Webpage/images/share-card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="images/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <header>
-    <div class="brand-area">
-        <div class="logo-container">
-            <img src="images/Sawant_Group_logo.PNG" alt="Sawant Group Logo" class="logo-img">
-        </div>
-        <div class="header-text">
-            <h1>Advisory Services</h1>
-            <span class="tagline">"Improving Lives through Data and Innovation"</span>
-        </div>
-    </div>
+  <div class="in">
+    <a class="brand" href="index.html"><img src="images/logo-mark.png" alt="Sawant Group" width="38" height="38"><span>Dr. Amit Sawant<q>Improving Lives through Data and Innovation</q></span></a>
+    <nav class="wide" aria-label="Main"><a href="Advisory_Services.html" aria-current="page">Services</a><a href="Portfolio.html">Portfolio</a><a href="Leadership.html">Leadership</a><a href="Publications.html">Publications</a><a href="Resources.html">Resources</a><a href="About.html">About</a></nav>
+    <a class="btn" href="https://calendly.com/apsawant">Book a Call</a>
+    <details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="index.html">Home</a><a href="Advisory_Services.html" aria-current="page">Services</a><a href="Portfolio.html">Portfolio</a><a href="Leadership.html">Leadership</a><a href="Publications.html">Publications</a><a href="Resources.html">Resources</a><a href="About.html">About</a></nav></details>
+  </div>
 </header>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="Advisory_Services.html" class="active">Advisory Services</a>
-    <a href="Portfolio.html">Portfolio</a>
-    <a href="Leadership.html">Leadership</a>
-    <a href="Publications.html">Publications</a>
-    <a href="Resources.html">Resources</a>
-</nav>
+<main>
+<section class="head">
+  <div class="in">
+    <h1>Advisory Services</h1>
+    <p class="lead">I work with startups, research teams and established companies on the decisions between a promising technology and a growing product.</p>
+    <div class="act"><a class="btn" href="https://calendly.com/apsawant">Book a Call</a><a href="mailto:apsawant@gmail.com">apsawant@gmail.com</a></div>
+  </div>
+</section>
 
-<div class="container">
-
-    <h3><b>My Career Evolution</b></h3>
-    <img src="images/Amit_Career_Evolution.PNG" alt="Career Evolution">
-
-    <h3><b>Areas of Product, Market, and Domain Expertise</b></h3>
-    <img src="images/Amit_Product_Market_Domain.PNG" alt="Product Market Domain Expertise">
-
-    <p>
-        Organizations currently or formerly associated with: Faculty at <a href="https://www.productleadership.com/">Institute of Product Leadership</a>; Executive in Residence with North Carolina State University's <a href="https://research.ncsu.edu/commercialization/"> Office of Technology Commercialization and New Ventures</a>; Venture Mentor at <a href="https://research.ncsu.edu/commercialization/nsf-i-corps/">NSF I-Corps</a>; Advisor at <a href="https://vjti-tbi.in/mentors.php">VJTI Technology Business Incubator</a>, <a href="https://www.optimumdataanalytics.com/">Optimum Data Analytics</a> (Data Analytics and AI startup), <a href="https://www.ungraytech.com/">Ungray</a> (Marketing Analytics startup), <a href="https://pennpac.org/">PennPAC</a>, and <a href="https://www.tsvanalytics.com/">TSV Analytics</a>; and Leadership Mentor at <a href="https://www.platohq.com/mentors/anit-sawant-879845115">Plato</a> and <a href="https://adplist.org/mentors/amit-sawant"> ADPlist</a>.
-    </p>
-
-    <h3><b>Areas of Career Coaching</b></h3>
-    <img src="images/Amit_Career_Coaching.PNG" alt="Career Coaching">
-
-    <h3><b>Some of my personal stories</b></h3>
-    <ul>
-        <li><a href="https://drive.google.com/file/d/1PaFBpKGuE91DgDqtFRF-7CR932v_cvZP/view?usp=drivesdk">Keeping Your Team Motivated and Connected in the Midst of Pandemic</a></li>
-        <li><a href="https://drive.google.com/file/d/15gLXCfYZ9N-JYOXF7dL61XG5edCObfLu/view?usp=drivesdk">Helping Engineers Become Well-Rounded Product Managers</a></li>
-        <li><a href="https://drive.google.com/file/d/1lxvXqfH2o0lM6AGFJba3RlNngacqlIg5/view?usp=drivesdk">How Data Made Me More Confident to Drive Big Decisions</a></li>
-        <li><a href="https://www.youtube.com/watch?v=Bauz7dKGGjY">Amit Sawant: The SuperHero – A Tribute by his team at Dell Technologies</a></li>
+<section class="band">
+  <div class="in">
+    <h2>Four Ways I Can Help</h2>
+    <p class="lead">Each comes with the kind of question it is meant to answer.</p>
+    <ul class="rows">
+<li><div><h3>You Have a Technology and Need a Market</h3><p class="when">Research Teams and University Spinouts</p></div><div><p>Customer discovery, market research and a commercialization strategy, including how to position the work for grant funding.</p><ul class="ask"><li>Who has this problem badly enough to pay for a solution?</li><li>Which market should we enter first?</li><li>What evidence will a funder or partner want to see?</li></ul></div></li>
+<li><div><h3>You Have a Product and Need Traction</h3><p class="when">Startup Founders</p></div><div><p>Product-market fit, pricing, go-to-market strategy and preparation for investors and accelerators.</p><ul class="ask"><li>Why are interested customers not buying?</li><li>What should we charge, and how?</li><li>Is our story ready for investors?</li></ul></div></li>
+<li><div><h3>You Have a Product Line and Need Growth</h3><p class="when">Established Companies</p></div><div><p>Portfolio strategy, competitive analysis, new product introduction and practical uses of data and AI.</p><ul class="ask"><li>Which products deserve the next dollar?</li><li>Where are competitors exposed?</li><li>Should we build, buy or partner?</li></ul></div></li>
+<li><div><h3>You Need an Informed Outside View</h3><p class="when">Consulting Firms and Expert Networks</p></div><div><p>Expert calls, market and technology assessments, and keynote talks.</p><ul class="ask"><li>Does this technology do what it claims?</li><li>How do buyers in this market decide?</li><li>Where is AI in healthcare actually heading?</li></ul></div></li>
     </ul>
+  </div>
+</section>
 
-    <h3><b>Snapshot of my various External Engagements</b></h3>
-    <img src="images/Leadership_banner.PNG" alt="Leadership Banner">
+<section class="band slate">
+  <div class="in">
+    <h2>From First Idea to Market Growth</h2>
+    <p class="lead">You can bring me in at any stage, for one piece or for the whole path.</p>
+    <div class="phase">
+      <div><h3>Discover</h3><dl><dt>Product</dt><dd>Vision, product-market fit</dd><dt>Market</dt><dd>Market research, competitive analysis</dd></dl></div>
+      <div><h3>Define</h3><dl><dt>Product</dt><dd>Definition and design, pricing</dd><dt>Market</dt><dd>Go-to-market strategy, business development</dd></dl></div>
+      <div><h3>Launch and Grow</h3><dl><dt>Product</dt><dd>New product introduction, growth</dd><dt>Market</dt><dd>Press releases, analyst briefings</dd></dl></div>
+    </div>
+    <p class="tech"><b>Technology I know well:</b> AI and machine learning, IoT, sensors and wearables, data management, storage, protection and security, cloud and datacenter infrastructure, and enterprise, consumer and SaaS software.</p>
+  </div>
+</section>
 
-    <h3><b>My Education and Work Experience</b></h3>
-    <img src="images/Amit_Education_WorkExp.PNG" alt="Education and Work Experience">
+<section class="band">
+  <div class="in">
+    <h2>Selected Strategy Projects</h2>
+    <ul class="rows">
+      <li><div><h3>Akron Biotech</h3><p class="when">2017</p></div><p>Marketing strategy for a cell therapy company. <a href="https://www.dropbox.com/s/4r92nbcqszh0z2k/Akron%20Biotech%20-%20Marketing%20Strategy.pdf">View the slides</a></p></li>
+      <li><div><h3>Palo Alto Networks</h3><p class="when">2017, The Wharton School</p></div><p>Business strategy for public cloud security. <a href="https://www.dropbox.com/s/l4v01yfmyq1r7yv/NA%20Public%20Cloud.pdf">View the slides</a></p></li>
+      <li><div><h3>Sitike Counseling Center</h3><p class="when">2021, PennPAC</p></div><p>Technology consulting on investing in sustainable technology infrastructure. <a href="https://www.dropbox.com/s/wjo599pfazihyas/PennPAC%20Sitike%20Final%20Presentation.pdf">View the slides</a></p></li>
+    </ul>
+    <p class="more"><a href="Portfolio.html">See the products I've worked on</a></p>
+  </div>
+</section>
 
-    <h3><b>My Entrepreneurship & Innovation Ecosystem</b></h3>
-    <img src="images/Amit_Entrepreneurship_Ecosystem.PNG" alt="Entrepreneurship Ecosystem">
+<section class="band stone">
+  <div class="in">
+    <h2>Career and Leadership Coaching</h2>
+    <p class="lead">Ten topics, from leading yourself to leading an organization.</p>
+    <ul class="rows">
+      <li><div><h3>Personal Effectiveness</h3><p class="when">Start with Yourself</p></div><p>Identifying ways to add value, end-to-end thinking, getting things done, and expanding your circle of competence and influence.</p></li>
+      <li><div><h3>People Management</h3><p class="when">Bring Out the Best in Others</p></div><p>Manager training, building a high-performing team, and crucial conversations.</p></li>
+      <li><div><h3>Leadership</h3><p class="when">Guide the Organization</p></div><p>Foundations of leadership, advanced leadership and executive leadership.</p></li>
+    </ul>
+    <p class="more">Stories from My Own Career</p>
+    <ul class="links">
+      <li><a href="https://drive.google.com/file/d/1PaFBpKGuE91DgDqtFRF-7CR932v_cvZP/view?usp=drivesdk">Keeping Your Team Motivated and Connected in the Midst of Pandemic</a></li>
+      <li><a href="https://drive.google.com/file/d/15gLXCfYZ9N-JYOXF7dL61XG5edCObfLu/view?usp=drivesdk">Helping Engineers Become Well-Rounded Product Managers</a></li>
+      <li><a href="https://drive.google.com/file/d/1lxvXqfH2o0lM6AGFJba3RlNngacqlIg5/view?usp=drivesdk">How Data Made Me More Confident to Drive Big Decisions</a></li>
+      <li><a href="https://www.youtube.com/watch?v=Bauz7dKGGjY">Amit Sawant: The SuperHero, a tribute by his team at Dell Technologies</a></li>
+    </ul>
+  </div>
+</section>
 
-    <p>
-        If you need any help, please feel free to email me at <b>apsawant@gmail.com</b> or schedule a time on my calendar: <a href="https://calendly.com/apsawant">https://calendly.com/apsawant</a>.
-    </p>
+<section class="band">
+  <div class="in">
+    <h2>The Network Behind the Advice</h2>
+    <p class="lead">I currently work with, or have worked with, these organizations.</p>
+    <ul class="rows">
+      <li><h3>Commercialization</h3><p>Executive in Residence with NC State's <a href="https://research.ncsu.edu/commercialization/">Office of Technology Commercialization and New Ventures</a>, and venture mentor at <a href="https://research.ncsu.edu/commercialization/nsf-i-corps/">NSF I-Corps</a></p></li>
+      <li><h3>Advisor</h3><p><a href="https://vjti-tbi.in/mentors.php">VJTI Technology Business Incubator</a>, <a href="https://www.optimumdataanalytics.com/">Optimum Data Analytics</a> (data analytics and AI), <a href="https://www.ungraytech.com/">Ungray</a> (marketing analytics), <a href="https://www.tsvanalytics.com/">TSV Analytics</a> and <a href="https://pennpac.org/">PennPAC</a></p></li>
+      <li><h3>Teaching and Mentoring</h3><p>Faculty at the <a href="https://www.productleadership.com/">Institute of Product Leadership</a>, and leadership mentor at <a href="https://www.platohq.com/mentors/anit-sawant-879845115">Plato</a> and <a href="https://adplist.org/mentors/amit-sawant">ADPList</a></p></li>
+    </ul>
+    <div class="figs"><figure><a href="images/ecosystem.webp"><img src="images/ecosystem.webp" alt="Logos of 32 organizations and programs in Amit Sawant’s entrepreneurship ecosystem, 19 in North Carolina and 13 beyond" width="2000" height="1122" loading="lazy"></a><figcaption>My entrepreneurship ecosystem: 32 organizations and programs, 19 of them in North Carolina. Select the image to enlarge it.</figcaption></figure></div>
+  </div>
+</section>
 
-</div>
+<section class="band go">
+  <div class="in">
+    <div><h2>Not Sure Which of These Fits?</h2><p class="lead">Describe the problem in a few lines. I will tell you whether I can help.</p></div>
+    <div class="act"><a class="btn" href="https://calendly.com/apsawant">Book a Call</a><a href="mailto:apsawant@gmail.com">apsawant@gmail.com</a></div>
+  </div>
+</section>
+</main>
 
 <footer>
-    © Dr. Amit Sawant — Webpage
+  <div class="in">
+    <nav aria-label="Footer"><a href="index.html">Home</a><a href="Advisory_Services.html">Services</a><a href="Portfolio.html">Portfolio</a><a href="Leadership.html">Leadership</a><a href="Publications.html">Publications</a><a href="Resources.html">Resources</a><a href="About.html">About</a></nav>
+    <nav aria-label="Social"><a href="https://www.linkedin.com/in/apsawant/">LinkedIn</a><a href="https://www.linkedin.com/company/sawant-group-llc/">Sawant Group</a><a href="https://substack.com/@apsawant19">Substack</a><a href="https://www.youtube.com/channel/UC7LkyeZ5MqLxpZL9naMs4ZA">Podcast</a><a href="https://x.com/apsawant">X</a><a href="https://instagram.com/apsawant19">Instagram</a></nav>
+    <p>© 2026 Dr. Amit Sawant. Consulting is offered through Sawant Group LLC and is separate from my university and NCInnovation roles.</p>
+  </div>
 </footer>
-
 </body>
 </html>

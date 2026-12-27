@@ -1,276 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="icon" type="image/png" href="images/Sawant_Group_LLC_logo_whiteS2.png">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta charset="UTF-8">
-<title>Dr. Amit Sawant – Webpage</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-
-<style>
-    /* Added to the desktop styles */
-.header-text {
-    display: flex;
-    flex-direction: column;
-}
-
-.tagline {
-    font-size: 14px;
-    font-weight: 400;
-    color: var(--logo-gold); /* Uses your existing gold branding */
-    margin-top: 2px;
-    letter-spacing: 0.5px;
-    font-style: italic;
-    opacity: 0.9;
-}
-
-/* Added to the @media (max-width: 768px) block */
-.tagline {
-    font-size: 12px !important; 
-}
-    
-    /* --- MOBILE RESPONSIVENESS --- */
-@media (max-width: 768px) {
-    .container {
-        width: 90%;          /* Uses percentage instead of fixed pixels */
-        padding: 20px;       /* Reduces padding for smaller screens */
-        margin: 20px auto;
-    }
-
-    img {
-        width: 100% !important; /* Forces images to shrink to fit the screen */
-        height: auto;
-    }
-
-    header h1 {
-        font-size: 18px;     /* Scales down text for the phone screen */
-    }
-
-    nav {
-        flex-wrap: wrap;     /* Allows menu items to wrap to a new line */
-    }
-
-    nav a {
-        padding: 10px;
-        font-size: 11px;
-    }
-}
-    :root {
-        --logo-blue: #003366;      /* Primary Navy from Logo */
-        --logo-gold: #FFD700;      /* Primary Gold from Logo */
-        --midnight-slate: #1B2631; /* Blue-based Neutral */
-        --bg-subtle: #F8FAFC;      /* Light background */
-        --text-dark: #2C3E50;      /* Softened dark text */
-    }
-
-    body {
-        margin: 0;
-        font-family: 'Plus Jakarta Sans', sans-serif;
-        background: var(--bg-subtle);
-        color: var(--text-dark);
-        line-height: 1.6;
-    }
-
-    /* --- BRANDED TIGHTER BANNER --- */
-    header {
-        background: linear-gradient(135deg, #001f3f 0%, var(--logo-blue) 100%);
-        color: white;
-        padding: 12px 5%;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        border-bottom: 4px solid var(--logo-gold);
-    }
-
-    .brand-area {
-        display: flex;
-        align-items: center;
-        gap: 15px;
-    }
-
-    .logo-container {
-        background: white;
-        padding: 4px;
-        border-radius: 4px;
-        display: flex;
-        align-items: center;
-        box-shadow: 0 2px 8px rgba(0,0,0,0.2);
-    }
-
-    .logo-img {
-        height: 40px;
-        width: auto;
-    }
-
-    header h1 {
-        margin: 0;
-        font-size: 20px;
-        font-weight: 700;
-        letter-spacing: -0.3px;
-    }
-
-    /* --- SLEEK NAV BAR --- */
-    nav {
-        background: var(--midnight-slate);
-        padding: 0 5%;
-        display: flex;
-        justify-content: center;
-        position: sticky;
-        top: 0;
-        z-index: 1000;
-        box-shadow: 0 4px 10px rgba(0,0,0,0.15);
-    }
-
-    nav a {
-        color: #ced4da;
-        padding: 14px 20px;
-        text-decoration: none;
-        font-weight: 600;
-        font-size: 13px;
-        transition: all 0.3s ease;
-        text-transform: uppercase;
-        letter-spacing: 0.8px;
-    }
-
-    nav a:hover {
-        color: var(--logo-gold);
-        background: rgba(255, 255, 255, 0.05);
-    }
-
-    nav a.active {
-        color: white;
-        border-bottom: 3px solid var(--logo-gold);
-    }
-
-    /* --- CONTENT AREA --- */
-    .container {
-        max-width: 1000px;
-        margin: 40px auto;
-        background: white;
-        padding: 40px;
-        border-radius: 12px;
-        box-shadow: 0 4px 20px rgba(0,0,0,0.05);
-    }
-
-    h3 {
-        color: var(--logo-blue);
-        border-bottom: 2px solid #edf2f7;
-        padding-bottom: 8px;
-        margin-top: 35px;
-        font-size: 22px;
-    }
-
-    ul {
-        padding-left: 20px;
-        list-style-type: square;
-    }
-
-    li {
-        margin-bottom: 12px;
-    }
-
-    a {
-        color: var(--logo-blue);
-        text-decoration: none;
-        font-weight: 600;
-    }
-
-    a:hover {
-        text-decoration: underline;
-    }
-
-    /* --- SOCIAL MEDIA TABLE --- */
-    table {
-        width: 100%;
-        margin-top: 20px;
-        border-collapse: collapse;
-    }
-
-    td {
-        padding: 10px;
-        text-align: center;
-    }
-
-    img {
-        max-width: 100%;
-        height: auto;
-        border-radius: 8px;
-    }
-
-    .social-link img {
-        transition: transform 0.2s;
-        border-radius: 4px;
-    }
-
-    .social-link img:hover {
-        transform: scale(1.1);
-    }
-
-    footer {
-        background: var(--midnight-slate);
-        color: #a0aec0;
-        padding: 40px 20px;
-        text-align: center;
-        font-size: 12px;
-        border-top: 4px solid var(--logo-gold);
-    }
-
-    footer strong {
-        color: white;
-    }
-</style>
+<title>Leadership | Dr. Amit Sawant</title>
+<meta name="description" content="How Dr. Amit Sawant leads teams: his principles, a guide to working with him, and what each career stage taught him.">
+<link rel="canonical" href="https://apsawant7.github.io/Webpage/Leadership.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Leadership | Dr. Amit Sawant">
+<meta property="og:description" content="How Dr. Amit Sawant leads teams: his principles, a guide to working with him, and what each career stage taught him.">
+<meta property="og:url" content="https://apsawant7.github.io/Webpage/Leadership.html">
+<meta property="og:image" content="https://apsawant7.github.io/Webpage/images/share-card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="images/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <header>
-    <div class="brand-area">
-        <div class="logo-container">
-            <img src="images/Sawant_Group_logo.PNG" alt="Sawant Group Logo" class="logo-img">
-        </div>
-        <div class="header-text">
-            <h1>Leadership</h1>
-            <span class="tagline">"Improving Lives through Data and Innovation"</span>
-        </div>
-    </div>
+  <div class="in">
+    <a class="brand" href="index.html"><img src="images/logo-mark.png" alt="Sawant Group" width="38" height="38"><span>Dr. Amit Sawant<q>Improving Lives through Data and Innovation</q></span></a>
+    <nav class="wide" aria-label="Main"><a href="Advisory_Services.html">Services</a><a href="Portfolio.html">Portfolio</a><a href="Leadership.html" aria-current="page">Leadership</a><a href="Publications.html">Publications</a><a href="Resources.html">Resources</a><a href="About.html">About</a></nav>
+    <a class="btn" href="https://calendly.com/apsawant">Book a Call</a>
+    <details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="index.html">Home</a><a href="Advisory_Services.html">Services</a><a href="Portfolio.html">Portfolio</a><a href="Leadership.html" aria-current="page">Leadership</a><a href="Publications.html">Publications</a><a href="Resources.html">Resources</a><a href="About.html">About</a></nav></details>
+  </div>
 </header>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="Advisory_Services.html">Advisory Services</a>
-    <a href="Portfolio.html">Portfolio</a>
-    <a href="Leadership.html">Leadership</a>
-    <a href="Publications.html">Publications</a>
-    <a href="Resources.html">Resources</a>
-</nav>
+<main>
+<section class="head">
+  <div class="in">
+    <h1>Leadership</h1>
+    <p class="lead">I have led 100+ product managers, engineers and cross-functional staff across 12+ countries. This is how I work, and what you can expect from me.</p>
+  </div>
+</section>
 
-<div class="container">
+<section class="band">
+  <div class="in">
+    <h2>What I Stand For</h2>
+    <div class="tiles">
+      <div class="t1"><h3>Team First</h3><p>I am an optimistic, reliable leader who puts my team's success first.</p></div>
+      <div class="t2"><h3>Grow Others</h3><p>As a coaching-focused leader, I cultivate growth in others to drive both team and organizational success.</p></div>
+      <div class="t3"><h3>Listen and Empower</h3><p>Through active listening and collaboration, I empower my team to reach their highest potential.</p></div>
+      <div class="t4"><h3>Always Learning</h3><p>I am driven to foster continuous learning and talent development to create exceptional teams that deliver results.</p></div>
+    </div>
+  </div>
+</section>
 
-    <img src="images/Amit_leadership_brand.PNG" alt="Leadership Brand">
+<section class="band slate">
+  <div class="in">
+    <h2>How to Work with Me</h2>
+    <p class="lead">Eight principles that help us do our best work together.</p>
+    <div class="phase"><div><h3>Trust</h3><p>Be open, invest in people</p><dl><dt>Transparency</dt><dd>I share information and context. If I don’t, please ask.</dd><dt>High-Performing Teams</dt><dd>I want to help you grow, and I want to learn from you.</dd><dt>I Can Be Reactive</dt><dd>It’s not you, it’s me. I respect people who challenge me, even when my first reaction is strong.</dd></dl></div><div><h3>Decide</h3><p>Debate, use data, then commit</p><dl><dt>Healthy Debate</dt><dd>The best ideas come from respectful challenge. I hold strong opinions loosely.</dd><dt>Bring Data</dt><dd>I like to decide with data. If we don’t have it, let’s get some.</dd><dt>Alignment</dt><dd>We work hard on the decision, then act as one team. Disagree and commit.</dd></dl></div><div><h3>Deliver</h3><p>Outcomes first, move fast</p><dl><dt>Outcomes Over Activity</dt><dd>Let’s talk about the outcome we want and how to reach it. Bring solutions.</dd><dt>Velocity</dt><dd>Speed is an advantage in the right direction. Let’s learn, decide and respond quickly.</dd></dl></div></div>
+  </div>
+</section>
 
-    <h3><b>Leadership Philosophy</b></h3>
-
-    <p>Some of my founding principles</p>
-
-    <ul>
-        <li>Collaborative Mindset (“never a zero-sum game”)</li>
-        <li>Humility and Authenticity</li>
-        <li>Emotional Intelligence and Listening Skills</li>
-        <li>Strategic Thinking and Questioning</li>
-        <li>Personal Growth and Resilience</li>
-        <li>Inclusive Leadership</li>
-        <li>Organizational Commitment</li>
+<section class="band">
+  <div class="in">
+    <h2>Founding Principles</h2>
+    <ul class="links">
+      <li>Collaborative mindset: it is never a zero-sum game</li><li>Humility and authenticity</li><li>Emotional intelligence and listening skills</li><li>Strategic thinking and questioning</li><li>Personal growth and resilience</li><li>Inclusive leadership</li><li>Organizational commitment</li>
     </ul>
+  </div>
+</section>
 
-    <h3><b>Amit’s Working Blueprint / How‑to / User Manual</b></h3>
+<section class="band stone">
+  <div class="in">
+    <h2>What Each Role Taught Me</h2>
+    <ul class="rows pairs">
+      <li><h3>Researcher and Engineer</h3><p>Be disciplined, dig deep and get comfortable with uncertainty.</p></li><li><h3>Technical and Product Marketing</h3><p>Put the customer at the center, and learn to speak different languages.</p></li><li><h3>Consultant</h3><p>Finalize the project scope upfront, and use time efficiently.</p></li><li><h3>Product and People Leader</h3><p>Bring customer feedback to engineering. Trust and delegate.</p></li><li><h3>CPO and COO</h3><p>Create the vision, build alignment and lead execution. Know what to build, buy or partner on.</p></li><li><h3>Entrepreneurship Professor</h3><p>Let students learn by doing, and ask questions before giving answers.</p></li>
+    </ul>
+    <div class="figs"><figure><a href="images/education-experience.webp"><img src="images/education-experience.webp" alt="Education and work experience: four degrees, ten roles and eight organizations" width="2000" height="1117" loading="lazy"></a><figcaption>Education and work experience: 4 degrees, 10 roles and 8 organizations. Select the image to enlarge it.</figcaption></figure></div>
+  </div>
+</section>
 
-    <img src="images/Amit_readme.PNG" alt="Amit Readme">
-
-</div>
+<section class="band go">
+  <div class="in">
+    <div><h2>Growing as a Leader, or Growing a Team?</h2><p class="lead">I coach managers and executives as well as advising companies.</p></div>
+    <div class="act"><a class="btn" href="https://calendly.com/apsawant">Book a Call</a><a href="mailto:apsawant@gmail.com">apsawant@gmail.com</a></div>
+  </div>
+</section>
+</main>
 
 <footer>
-    © Dr. Amit Sawant — Webpage
+  <div class="in">
+    <nav aria-label="Footer"><a href="index.html">Home</a><a href="Advisory_Services.html">Services</a><a href="Portfolio.html">Portfolio</a><a href="Leadership.html">Leadership</a><a href="Publications.html">Publications</a><a href="Resources.html">Resources</a><a href="About.html">About</a></nav>
+    <nav aria-label="Social"><a href="https://www.linkedin.com/in/apsawant/">LinkedIn</a><a href="https://www.linkedin.com/company/sawant-group-llc/">Sawant Group</a><a href="https://substack.com/@apsawant19">Substack</a><a href="https://www.youtube.com/channel/UC7LkyeZ5MqLxpZL9naMs4ZA">Podcast</a><a href="https://x.com/apsawant">X</a><a href="https://instagram.com/apsawant19">Instagram</a></nav>
+    <p>© 2026 Dr. Amit Sawant. Consulting is offered through Sawant Group LLC and is separate from my university and NCInnovation roles.</p>
+  </div>
 </footer>
-
 </body>
 </html>

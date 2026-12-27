@@ -1,318 +1,99 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="icon" type="image/png" href="images/Sawant_Group_LLC_logo_whiteS2.png">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta charset="UTF-8">
-<title>Dr. Amit Sawant – Webpage</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-
-<style>
-    /* Added to the desktop styles */
-.header-text {
-    display: flex;
-    flex-direction: column;
-}
-
-.tagline {
-    font-size: 14px;
-    font-weight: 400;
-    color: var(--logo-gold); /* Uses your existing gold branding */
-    margin-top: 2px;
-    letter-spacing: 0.5px;
-    font-style: italic;
-    opacity: 0.9;
-}
-
-/* Added to the @media (max-width: 768px) block */
-.tagline {
-    font-size: 12px !important; 
-}
-    
-    /* --- MOBILE RESPONSIVENESS --- */
-@media (max-width: 768px) {
-    .container {
-        width: 90%;          /* Uses percentage instead of fixed pixels */
-        padding: 20px;       /* Reduces padding for smaller screens */
-        margin: 20px auto;
-    }
-
-    img {
-        width: 100% !important; /* Forces images to shrink to fit the screen */
-        height: auto;
-    }
-
-    header h1 {
-        font-size: 18px;     /* Scales down text for the phone screen */
-    }
-
-    nav {
-        flex-wrap: wrap;     /* Allows menu items to wrap to a new line */
-    }
-
-    nav a {
-        padding: 10px;
-        font-size: 11px;
-    }
-}
-    :root {
-        --logo-blue: #003366;      /* Primary Navy from Logo */
-        --logo-gold: #FFD700;      /* Primary Gold from Logo */
-        --midnight-slate: #1B2631; /* Blue-based Neutral */
-        --bg-subtle: #F8FAFC;      /* Light background */
-        --text-dark: #2C3E50;      /* Softened dark text */
-    }
-
-    body {
-        margin: 0;
-        font-family: 'Plus Jakarta Sans', sans-serif;
-        background: var(--bg-subtle);
-        color: var(--text-dark);
-        line-height: 1.6;
-    }
-
-    /* --- BRANDED TIGHTER BANNER --- */
-    header {
-        background: linear-gradient(135deg, #001f3f 0%, var(--logo-blue) 100%);
-        color: white;
-        padding: 12px 5%;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        border-bottom: 4px solid var(--logo-gold);
-    }
-
-    .brand-area {
-        display: flex;
-        align-items: center;
-        gap: 15px;
-    }
-
-    .logo-container {
-        background: white;
-        padding: 4px;
-        border-radius: 4px;
-        display: flex;
-        align-items: center;
-        box-shadow: 0 2px 8px rgba(0,0,0,0.2);
-    }
-
-    .logo-img {
-        height: 40px;
-        width: auto;
-    }
-
-    header h1 {
-        margin: 0;
-        font-size: 20px;
-        font-weight: 700;
-        letter-spacing: -0.3px;
-    }
-
-    /* --- SLEEK NAV BAR --- */
-    nav {
-        background: var(--midnight-slate);
-        padding: 0 5%;
-        display: flex;
-        justify-content: center;
-        position: sticky;
-        top: 0;
-        z-index: 1000;
-        box-shadow: 0 4px 10px rgba(0,0,0,0.15);
-    }
-
-    nav a {
-        color: #ced4da;
-        padding: 14px 20px;
-        text-decoration: none;
-        font-weight: 600;
-        font-size: 13px;
-        transition: all 0.3s ease;
-        text-transform: uppercase;
-        letter-spacing: 0.8px;
-    }
-
-    nav a:hover {
-        color: var(--logo-gold);
-        background: rgba(255, 255, 255, 0.05);
-    }
-
-    nav a.active {
-        color: white;
-        border-bottom: 3px solid var(--logo-gold);
-    }
-
-    /* --- CONTENT AREA --- */
-    .container {
-        max-width: 1000px;
-        margin: 40px auto;
-        background: white;
-        padding: 40px;
-        border-radius: 12px;
-        box-shadow: 0 4px 20px rgba(0,0,0,0.05);
-    }
-
-    h3 {
-        color: var(--logo-blue);
-        border-bottom: 2px solid #edf2f7;
-        padding-bottom: 8px;
-        margin-top: 35px;
-        font-size: 22px;
-    }
-
-    ul {
-        padding-left: 20px;
-        list-style-type: square;
-    }
-
-    li {
-        margin-bottom: 12px;
-    }
-
-    a {
-        color: var(--logo-blue);
-        text-decoration: none;
-        font-weight: 600;
-    }
-
-    a:hover {
-        text-decoration: underline;
-    }
-
-    /* --- SOCIAL MEDIA TABLE --- */
-    table {
-        width: 100%;
-        margin-top: 20px;
-        border-collapse: collapse;
-    }
-
-    td {
-        padding: 10px;
-        text-align: center;
-    }
-
-    img {
-        max-width: 100%;
-        height: auto;
-        border-radius: 8px;
-    }
-
-    .social-link img {
-        transition: transform 0.2s;
-        border-radius: 4px;
-    }
-
-    .social-link img:hover {
-        transform: scale(1.1);
-    }
-
-    footer {
-        background: var(--midnight-slate);
-        color: #a0aec0;
-        padding: 40px 20px;
-        text-align: center;
-        font-size: 12px;
-        border-top: 4px solid var(--logo-gold);
-    }
-
-    footer strong {
-        color: white;
-    }
-</style>
+<title>Portfolio | Dr. Amit Sawant</title>
+<meta name="description" content="20+ products across health tech, data protection, infrastructure and imaging, with the industries, data and technology behind them.">
+<link rel="canonical" href="https://apsawant7.github.io/Webpage/Portfolio.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Portfolio | Dr. Amit Sawant">
+<meta property="og:description" content="20+ products across health tech, data protection, infrastructure and imaging, with the industries, data and technology behind them.">
+<meta property="og:url" content="https://apsawant7.github.io/Webpage/Portfolio.html">
+<meta property="og:image" content="https://apsawant7.github.io/Webpage/images/share-card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="images/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <header>
-    <div class="brand-area">
-        <div class="logo-container">
-            <img src="images/Sawant_Group_logo.PNG" alt="Sawant Group Logo" class="logo-img">
-        </div>
-        <div class="header-text">
-            <h1>Portfolio</h1>
-            <span class="tagline">"Improving Lives through Data and Innovation"</span>
-        </div>
-    </div>
+  <div class="in">
+    <a class="brand" href="index.html"><img src="images/logo-mark.png" alt="Sawant Group" width="38" height="38"><span>Dr. Amit Sawant<q>Improving Lives through Data and Innovation</q></span></a>
+    <nav class="wide" aria-label="Main"><a href="Advisory_Services.html">Services</a><a href="Portfolio.html" aria-current="page">Portfolio</a><a href="Leadership.html">Leadership</a><a href="Publications.html">Publications</a><a href="Resources.html">Resources</a><a href="About.html">About</a></nav>
+    <a class="btn" href="https://calendly.com/apsawant">Book a Call</a>
+    <details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="index.html">Home</a><a href="Advisory_Services.html">Services</a><a href="Portfolio.html" aria-current="page">Portfolio</a><a href="Leadership.html">Leadership</a><a href="Publications.html">Publications</a><a href="Resources.html">Resources</a><a href="About.html">About</a></nav></details>
+  </div>
 </header>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="Advisory_Services.html">Advisory Services</a>
-    <a href="Portfolio.html">Portfolio</a>
-    <a href="Leadership.html">Leadership</a>
-    <a href="Publications.html">Publications</a>
-    <a href="Resources.html">Resources</a>
-</nav>
+<main>
+<section class="head">
+  <div class="in">
+    <h1>Portfolio</h1>
+    <p class="lead">I have worked on 20+ hardware and software products for enterprises and consumers, averaging three releases each, from mainframes to wearables.</p>
+  </div>
+</section>
 
-<div class="container">
+<section class="band">
+  <div class="in">
+    <h2>Products</h2>
+    <ul class="work many">
+      <li><div class="shot dark"><img src="images/work-imass.webp" alt="Tissue scans comparing existing imaging with IR-MALDESI" loading="lazy"></div><h3><a href="https://imassinnovations.com/">iMass Innovations</a></h3><p>Mass spectrometry products for molecular microscopy.</p></li>
+      <li><div class="shot photo"><img src="images/work-arthrolax.webp" alt="Illustration of a runner with knee pain" loading="lazy"></div><h3><a href="https://arthrolax.com/">ArthroLax</a></h3><p>AI-powered clinical knee arthrometer platform.</p></li>
+      <li><div class="shot "><img src="images/work-4dqpi.webp" alt="Height map of an evaporating alcohol droplet" loading="lazy"></div><h3><a href="https://rosporras.wixsite.com/mysite/portfolio">DynamiQ</a></h3><p>4D quantitative phase imaging platform.</p></li>
+      <li><div class="shot "><img src="images/work-somatix.webp" alt="SafeBeing wearable bands, app and dashboards" loading="lazy"></div><h3><a href="https://somatix.com/">Somatix</a></h3><p>SafeBeing and SmokeBeat, wearable health-tech products.</p></li>
+      <li><div class="shot "><img src="images/work-powerprotect.webp" alt="Dell EMC PowerProtect appliances" loading="lazy"></div><h3><a href="https://www.delltechnologies.com/en-us/data-protection/powerprotect-dd-series.htm">Dell PowerProtect DD</a></h3><p>Data protection appliances.</p></li>
+      <li><div class="shot "><img src="images/work-idpa.webp" alt="Dell EMC Integrated Data Protection Appliance" loading="lazy"></div><h3>Dell EMC IDPA</h3><p>Integrated data protection appliances.</p></li>
+      <li><div class="shot "><img src="images/work-steelfusion.webp" alt="Diagram of SteelFusion linking a remote office to a datacenter" loading="lazy"></div><h3>Riverbed SteelFusion</h3><p>Converged infrastructure for branch offices.</p></li>
+      <li><div class="shot "><img src="images/work-snapmirror.webp" alt="Diagram of SnapMirror and SnapVault replication" loading="lazy"></div><h3>NetApp SnapMirror and SnapVault</h3><p>Data replication and backup.</p></li>
+    </ul>
+  </div>
+</section>
 
-    <h3><b>Professional Body of Work</b></h3>
+<section class="band stone">
+  <div class="in">
+    <h2>The Career in Five Charts</h2>
+    <p class="lead">Select any chart to see it full size.</p>
+    <div class="figs">
+      <figure><a href="images/executive-dashboard.webp"><img src="images/executive-dashboard.webp" alt="Executive dashboard: $2.4B+ annual portfolio revenue managed, 230% growth in hyper-converged infrastructure, $15M+ raised, 8-figure exit" width="2000" height="1120" loading="lazy"></a><figcaption><b>Executive dashboard.</b> $2.4B+ in annual portfolio revenue managed, $15M+ raised, an 8-figure startup exit and teams in 12+ countries.</figcaption></figure>
+      <figure><a href="images/products-map.webp"><img src="images/products-map.webp" alt="Map of 21 products at TCS, NC State, NetApp, Riverbed, Dell and Somatix" width="2000" height="1118" loading="lazy"></a><figcaption><b>Products.</b> 21 products at six organizations, covering chips, storage, data protection, networks and health wearables.</figcaption></figure>
+      <figure><a href="images/industries-map.webp"><img src="images/industries-map.webp" alt="Timeline of 16 industries served from 1999 to today" width="2000" height="1119" loading="lazy"></a><figcaption><b>Industries.</b> 16 industries since 1999, moving from high-tech and finance into health, agtech and cleantech.</figcaption></figure>
+      <figure><a href="images/data-iceberg.webp"><img src="images/data-iceberg.webp" alt="Iceberg chart of data experience, with insights above the surface and infrastructure below" width="2000" height="1120" loading="lazy"></a><figcaption><b>Data.</b> Work on both the insights people see and the infrastructure underneath them.</figcaption></figure>
+      <figure><a href="images/tech-stack.webp"><img src="images/tech-stack.webp" alt="Engineering technology stack in six layers, from apps and devices to compliance" width="2000" height="1120" loading="lazy"></a><figcaption><b>Technology.</b> Six layers, from apps and AI models to cloud, privacy and product safety standards.</figcaption></figure>
+    </div>
+  </div>
+</section>
 
-    <img src="images/Amit_Executive_Dashboard.PNG" alt="Executive Dashboard">
-    <br><br>
-    <img src="images/Amit_Industries_Map.PNG" alt="Industries Map">
-    <br><br>
-    <img src="images/Amit_Data_Journey_Map.PNG" alt="Data Journey Map">
-    <br><br>
-    <img src="images/Amit_Engineering_Tech_Stack.PNG" alt="Engineering Tech Stack">
+<section class="band">
+  <div class="in pair">
+    <div>
+      <h2>Data Visualization Research</h2>
+      <p>My research field is the visualization of large, multidimensional datasets: turning thousands of measurements into pictures that let people explore, compare and discover quickly and accurately.</p>
+      <p>I have applied it to weather, astrophysics simulations of supernovas, stock prices, retail orders and storage server performance.</p>
+      <p class="more"><a href="https://www.dropbox.com/s/noi6wsb378i4884/Visualization_and_Analytics_portfolio.pdf">Download the visualization portfolio (PDF)</a></p>
+      <p><a href="Publications.html">Browse the research papers</a></p>
+    </div>
+    <a href="images/visualization-collage.webp"><img src="images/visualization-collage.webp" alt="Collage of data visualizations, including maps, spirals and three-dimensional plots" width="1100" height="1100" loading="lazy"></a>
+  </div>
+</section>
 
-    <h3><b>Product Portfolio</b></h3>
-    <p>
-        Here is a list of Software and Hardware products, both in the Enterprise and Consumer space, that I had the pleasure to work on throughout my career (20+ products and on average 3 releases/iterations per product).
-    </p>
-    <img src="images/Amit_Products_Map.PNG" alt="Products Map">
-
-    <h3><b>iMass Innovation's Mass Spectrometry Products</b></h3>
-    <p><b><a href="https://imassinnovations.com/">iMass Innovation's Breakthrough Technology in Molecular Microscopy</a></b></p>
-    <img src="images/iMass_Innovations_project.png" width="600" alt="iMass Innovations Product">
-    
-    <h3><b>ArthroLax's HealthTech Products</b></h3>
-    <p><b><a href="https://arthrolax.com/">ArthroLax's AI-powered Clinical Knee Arthrometer Platform</a></b></p>
-    <img src="images/ArthroLax_project.png" width="600" alt="ArthroLax Product">
-
-    <h3><b>4D Quantitative Phase Imaging Products</b></h3>
-    <p><b><a href="https://rosporras.wixsite.com/mysite/portfolio">4D Quantitative Phase Imaging Platform</a></b></p>
-    <img src="images/4D_QPI_project.png" width="600" alt="4D QPI Product">
-    
-    <h3><b>Somatix's Wearable HealthTech Products</b></h3>
-    <p><b><a href="https://somatix.com/">Somatix's SafeBeing and SmokeBeat</a></b></p>
-    <img src="images/Somatix_product.JPG" width="600" alt="Somatix Product">
-
-    <h3><b>Dell EMC's Data Protection Products</b></h3>
-    <p><b><a href="https://www.delltechnologies.com/en-us/data-protection/powerprotect-dd-series.htm">PowerProtect DD Appliances</a></b></p>
-    <img src="images/Target_appliances.png" width="400" alt="PowerProtect Appliances">
-
-    <p><b><a href="https://www.delltechnologies.com/en-us/data-protection/integrated-data-protection-appliance.htm">Dell EMC Integrated Data Protection Appliances (IDPA)</a></b></p>
-    <img src="images/IDPA.png" width="300" alt="IDPA">
-
-    <h3><b><a href="https://www.riverbed.com/products/steelfusion.html">Riverbed Technology's SteelFusion</a></b></h3>
-    <img src="images/SteelFusion.png" width="600" alt="SteelFusion">
-
-    <h3><b>NetApp's Data Protection Products</b></h3>
-    <p>
-        <b><a href="https://www.netapp.com/us/products/backup-recovery/snapmirror-data-replication.aspx">SnapMirror</a></b> and 
-        <b><a href="https://www.netapp.com/us/products/protection-software/snapvault.aspx">SnapVault</a></b>
-    </p>
-    <img src="images/SnapMirror_SnapVault.png" width="600" alt="SnapMirror and SnapVault">
-
-    <h3><b>Visualization Portfolio</b></h3>
-    <p>
-        Link to download my Visualization and Analytics Portfolio – 
-        <a href="https://www.dropbox.com/s/noi6wsb378i4884/Visualization_and_Analytics_portfolio.pdf">link</a>
-    </p>
-
-    <h3><b>Visualization Collage</b></h3>
-    <img src="images/visualization_collage_large.jpg" width="700" alt="Visualization Collage">
-
-    <p>
-        My primary interest is computer graphics and analytics, specifically information visualization and scientific visualization of large, multi-dimensional datasets in ways that allow viewers to rapidly and accurately explore, analyze, compare, validate, monitor, and discover within data. Effective representation of large, complex collections of information (datasets) presents a difficult challenge. Datasets are collections of strings and numbers usually representing measurements or results. Visualization is a solution that uses a visual interface to support efficient analysis and discovery within the data. It presents this information in a pictorial form that a viewer can use to 'see' values, relationships, and structure inherent in the dataset. Common examples of large, multi-dimensional datasets include geographic weather information, astrophysics supernova flow data, and storage server performance metrics. The overwhelming amount of information stored in these datasets makes them difficult to analyze using traditional mathematical or statistical methods.
-    </p>
-
-</div>
+<section class="band go">
+  <div class="in">
+    <div><h2>Working on Something Similar?</h2><p class="lead">Tell me about the product and where it is stuck.</p></div>
+    <div class="act"><a class="btn" href="https://calendly.com/apsawant">Book a Call</a><a href="mailto:apsawant@gmail.com">apsawant@gmail.com</a></div>
+  </div>
+</section>
+</main>
 
 <footer>
-    © Dr. Amit Sawant — Webpage
+  <div class="in">
+    <nav aria-label="Footer"><a href="index.html">Home</a><a href="Advisory_Services.html">Services</a><a href="Portfolio.html">Portfolio</a><a href="Leadership.html">Leadership</a><a href="Publications.html">Publications</a><a href="Resources.html">Resources</a><a href="About.html">About</a></nav>
+    <nav aria-label="Social"><a href="https://www.linkedin.com/in/apsawant/">LinkedIn</a><a href="https://www.linkedin.com/company/sawant-group-llc/">Sawant Group</a><a href="https://substack.com/@apsawant19">Substack</a><a href="https://www.youtube.com/channel/UC7LkyeZ5MqLxpZL9naMs4ZA">Podcast</a><a href="https://x.com/apsawant">X</a><a href="https://instagram.com/apsawant19">Instagram</a></nav>
+    <p>© 2026 Dr. Amit Sawant. Consulting is offered through Sawant Group LLC and is separate from my university and NCInnovation roles.</p>
+  </div>
 </footer>
-
 </body>
 </html>
