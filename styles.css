@@ -447,3 +447,5 @@ header .brand q{color:var(--ink);font-weight:500}
 @media(max-width:800px){.jobs{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:1000px){.line.eight{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:26px}}
 @media(max-width:700px){.line.eight{grid-template-columns:minmax(0,1fr);row-gap:0}.ways{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}}
+#consulting .tech,#consulting .tech b{color:var(--ink)}
+#consulting .tech{margin-top:18px}
