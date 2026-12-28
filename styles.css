@@ -171,6 +171,46 @@ header .menu summary{font-weight:600}
 @media(max-width:560px){header .btn{font-size:14px}}
 @media(max-width:375px){header .btn{font-size:13.5px}}
 
+/* Results as short case studies */
+.cases{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:24px}
+.cases article{background:#fff;border-radius:var(--round);padding:20px}
+.cases .fig{font-size:clamp(25px,2.2vw,30px);font-weight:600;letter-spacing:-.04em;line-height:1.1;color:var(--bronze-ink)}
+.cases .lab{color:var(--soft);font-size:14px;margin:2px 0 14px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.cases h3{font-size:17px}
+.cases h3~p{margin-top:8px;font-size:14px;line-height:1.5}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:20px}
+.quotes blockquote{margin:0;background:var(--ink);color:#fff;border-radius:var(--round);padding:22px}
+.quotes cite{display:block;margin-top:10px;font-style:normal;color:var(--bronze);font-size:14px}
+.said{margin-top:40px}
+.quotes.six{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:16px}
+.six blockquote{display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.six cite{margin:0;color:var(--bronze);line-height:1.4}
+@media(max-width:1000px){.quotes.six{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.quotes.six{grid-template-columns:minmax(0,1fr);gap:10px}}
+.voices{margin-top:28px;padding-top:20px;border-top:1px solid var(--line)}
+.voices .quotes{margin-top:12px}
+.voices blockquote{background:var(--mist);color:var(--ink);padding:18px 20px;font-size:16px;font-weight:500}
+.voices .src{margin-top:10px;color:var(--soft);font-size:14px}
+.names .sep{margin-left:auto}
+.copy{background:none;border:1px solid #7d8086;border-radius:99px;color:#fff;font:inherit;font-size:14px;min-height:36px;padding:0 14px;cursor:pointer}
+#contact .act>*{flex:none;white-space:nowrap}
+@media(min-width:1181px){#contact .act{flex-wrap:nowrap}}
+@media(max-width:1180px){#contact .go-in,#contact .in{grid-template-columns:minmax(0,1fr)}#contact .act{justify-content:flex-start}}
+.copy:hover{border-color:var(--bronze);color:var(--bronze)}
+/* Booking bar at the bottom of the screen on phones */
+.dock{display:none}
+@media(max-width:1000px){.cases{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){
+  .cases{grid-template-columns:minmax(0,1fr);gap:10px}
+  .names .sep{margin-left:0}
+  header .in>.btn{display:none}
+  header .brand q{max-width:none;font-size:13px}
+  .dock{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;position:fixed;inset:auto 0 0;z-index:6;padding:8px 16px calc(8px + env(safe-area-inset-bottom));background:var(--sand);border-top:2px solid var(--bronze)}
+  .dock .btn{justify-content:center;min-height:46px;font-size:15.5px;font-weight:600}
+  .dock .alt{background:#fff;color:var(--ink)}
+  body{padding-bottom:66px}
+}
+
 /* About */
 .prose p{margin-top:14px;max-width:72ch}
 .prose b{font-weight:600}
@@ -290,3 +330,32 @@ figcaption b{color:var(--ink);font-weight:600}
   .go ol{grid-template-columns:minmax(0,1fr);gap:10px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}@view-transition{navigation:none}}
+
+/* Logo strip */
+.names .in{align-items:center;gap:12px 32px;padding-block:16px}
+.names a{display:block;text-decoration:none;transition:opacity .2s}
+.nb{white-space:nowrap}
+.names .sep{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px}
+.names .lg{opacity:.88}
+@media(min-width:1001px) and (max-width:1180px){.names .in{column-gap:22px}.names .sep{gap:18px}}
+.names .lg:hover{opacity:1}
+.names .lg img{width:auto;mix-blend-mode:multiply}
+.names .netapp img{height:19px}.names .riverbed img{height:25px;margin-top:-5px}.names .dell img{height:18px}.names .somatix img{height:26px;margin-top:-7px}
+.names .sch{font-size:17px;font-weight:600;letter-spacing:-.02em;color:var(--ink)}
+.names .sch:hover{text-decoration:underline}
+@media(max-width:1060px){.names .sep{margin-left:0}}
+@media(max-width:700px){.names .in{gap:16px 28px;padding-block:18px}.names span{flex-basis:100%;margin-bottom:-6px}.names .netapp img{height:18px}}
+
+/* Tagline: dark enough to read easily on the sand band */
+header .brand q{color:var(--ink);font-weight:500}
+
+/* Rules instead of boxes, so the case studies are the only cards */
+.svc{gap:26px 40px;margin-top:24px}
+.svc li{background:none;border-radius:0;padding:16px 0 0;border-top:2px solid var(--ink)}
+.quotes.six{gap:26px 32px;margin-top:20px}
+.six blockquote{background:none;color:var(--ink);border-radius:0;padding:16px 0 0;border-top:2px solid var(--bronze)}
+.six blockquote p{font-size:17px;line-height:1.42;letter-spacing:-.01em;font-weight:500}
+.six cite{color:var(--soft)}
+.bg{background:var(--mist)}
+#talks{background:#fff}
+.hero p,.go ol li div{text-wrap:balance}
