@@ -403,3 +403,20 @@ header .brand q{color:var(--ink);font-weight:500}
 #industries{scroll-margin-top:90px}
 @media(max-width:700px){.inds dl{grid-template-columns:minmax(0,1fr)}}
 .ph{display:inline-block}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* Agribusiness proof */
+.inds.agri{background:#fff}
+.inds.agri>p{margin-top:6px;max-width:92ch}
+.inds.agri dl{grid-template-columns:repeat(3,minmax(0,1fr))}
+.inds.agri .more{margin-top:14px}
+#agribusiness{scroll-margin-top:60px}
+@media(max-width:700px){.inds.agri dl{grid-template-columns:minmax(0,1fr)}}
+#agribusiness .sub{margin-top:26px;font-size:18px}
+#agribusiness .sub+p{color:var(--soft);margin-top:3px}
+.ideas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px;padding:0;list-style:none}
+.ideas li{background:#fff;border-radius:var(--round);padding:16px 18px}
+.ideas h4{margin:0;font-size:15px;font-weight:600}
+.ideas p{margin-top:4px}
+@media(max-width:900px){.ideas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.ideas{grid-template-columns:minmax(0,1fr)}}
