@@ -393,3 +393,13 @@ header .brand q{color:var(--ink);font-weight:500}
 .jump a{padding:6px 14px;border:1px solid var(--line);border-radius:99px;color:var(--ink);font-weight:500}
 .jump a:hover{border-color:var(--bronze-ink)}
 #coaching{scroll-margin-top:70px}
+
+/* Industries on the home page */
+.inds{margin-top:30px;padding:20px 22px;background:var(--mist);border-radius:var(--round)}
+.inds dl{display:grid;grid-template-columns:1.7fr 1.3fr .8fr;gap:14px 32px;margin:12px 0 0}
+.inds dt{color:var(--bronze-ink);font-weight:500}
+.inds dd{margin:2px 0 0}
+.inds .more{margin-top:14px}
+#industries{scroll-margin-top:90px}
+@media(max-width:700px){.inds dl{grid-template-columns:minmax(0,1fr)}}
+.ph{display:inline-block}
