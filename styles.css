@@ -449,3 +449,6 @@ header .brand q{color:var(--ink);font-weight:500}
 @media(max-width:700px){.line.eight{grid-template-columns:minmax(0,1fr);row-gap:0}.ways{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}}
 #consulting .tech,#consulting .tech b{color:var(--ink)}
 #consulting .tech{margin-top:18px}
+.voices blockquote.big{background:none;padding:0;margin:10px 0 0;border:0;font-size:inherit}
+.voices blockquote.big p{max-width:56ch}
+.voices .src{max-width:none}
