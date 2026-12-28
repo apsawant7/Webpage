@@ -147,6 +147,19 @@ header .in{min-height:76px}
 @media(max-width:400px){.brand{font-size:16.5px;gap:8px}.brand img{width:38px;height:38px}.brand q{font-size:12px}header .btn{padding:0 10px}.menu summary{padding-inline:2px}}
 @media(max-width:375px){header .in{gap:7px}.brand{font-size:15.5px;gap:7px}.brand img{width:34px;height:34px}.brand q{font-size:12px}header .btn{padding:0 10px;font-size:13.5px}.menu summary{padding-inline:2px}}
 
+/* Sand bands that mark the top and bottom of every page */
+:root{--sand:#e8dac1;--on-sand:#5e4424}
+header{background:var(--sand);backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom:2px solid var(--bronze)}
+header .brand q{color:var(--on-sand)}
+header nav a{color:#413c35}
+header nav a:hover{color:#000}
+header nav a[aria-current]{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-color:var(--on-sand);text-decoration-thickness:2px;text-underline-offset:7px}
+header .menu nav{background:var(--sand);border-bottom:2px solid var(--bronze)}
+footer{padding-bottom:0}
+footer .in{row-gap:12px}
+footer nav a{color:#fff;font-weight:500}
+footer p{padding-block:9px;font-size:13px;color:#3d3222;border-image:linear-gradient(var(--sand),var(--sand)) fill 0/0/0 100vw}
+
 /* About */
 .prose p{margin-top:14px;max-width:72ch}
 .prose b{font-weight:600}
