@@ -1,0 +1,684 @@
+// Every talk, paper and article on the Publications page.
+// To add one, copy an entry, paste it at the top of the list and edit it.
+// Leave link as "" when there is nothing to link to.
+const items = [
+    {
+        no: 75,
+        cat: "Presentation",
+        year: 2025,
+        title: "AI-powered Predictive Care: From Reactive Treatment to Proactive Health Management",
+        link: "https://www.linkedin.com/events/virtualsummit-globalhealthtechs7383888552754888704/",
+        authors: "Sawant, Amit",
+        desc: `<i>Health Tech 2025-2026 Summit</i><br>
+               (Video at 1:20:50) | <a href="https://drive.google.com/file/d/13keT5afHKPS3SmaEviH7839JRmMy8Uuu" target="_blank"><b>Slides</b></a>`
+    },
+    {
+        no: 74,
+        cat: "Presentation",
+        year: 2025,
+        title: "The Intelligent Edge: Harnessing AI to Unlock the Next Frontier in Real Estate Value",
+        link: "",
+        authors: "Sawant, Amit",
+        desc: `<i>Reshaped 2025 by NCCIQ: AI x Real Estate</i><br>
+               <a href="https://drive.google.com/file/d/11LxLVgtM8PyI96n5pPXL6wE3XYc7qr9M" target="_blank"><b>Slides</b></a>`
+    },
+    {
+        no: 73,
+        cat: "Presentation",
+        year: 2025,
+        title: "How are Wearable Technology and Connected Devices Revolutionizing Healthcare?",
+        link: "",
+        authors: "Sawant, Amit",
+        desc: "<i>North Carolina Executive Roundtable Forum</i>"
+    },
+    {
+        no: 72,
+        cat: "Panel Discussion",
+        year: 2024,
+        title: "Navigating the AI Revolution in Healthcare with Ramin Naimi and Michael Archuleta",
+        link: "https://www.youtube.com/watch?v=140TsCnIqCI&t=16607s",
+        authors: "Sawant, Amit",
+        desc: "<i>Health Tech 2024-2025 Summit</i> (Video at 4:36:47)"
+    },
+    {
+        no: 71,
+        cat: "Presentation",
+        year: 2024,
+        title: "How Generative AI Is and Will Revolutionize Healthcare?",
+        link: "https://www.youtube.com/watch?v=140TsCnIqCI&t=10770s",
+        authors: "Sawant, Amit",
+        desc: "<i>Health Tech 2024-2025 Summit</i> (Video at 2:59:30)"
+    },
+    {
+        no: 70,
+        cat: "Presentation",
+        year: 2023,
+        title: "Wearable Technology in Healthcare: Past, Present and Future",
+        link: "https://www.youtube.com/watch?v=W4Wp8OoT4vA&t=10780s",
+        authors: "Sawant, Amit",
+        desc: `<i>Health Tech 2023-2024 Summit</i><br>
+               (Video at 2:59:41) | <a href="https://drive.google.com/file/d/1e8_eLc5Bia9MAqJVefaL1ueoBTDAzgb4/view?usp=drivesdk" target="_blank"><b>Slides</b></a>`
+    },
+    {
+        no: 69,
+        cat: "Paper",
+        year: 2023,
+        title: "ChatGPT and Healthcare: The Benefits, Uses and Ethics Behind It",
+        link: "https://www.dropbox.com/s/8xq481gv7ixhc1j/ChatGPT_and_Healthcare_2023_paper.pdf",
+        authors: "Sawant, Amit; Parikh, Aarushi",
+        desc: ""
+    },
+    {
+        no: 68,
+        cat: "Paper",
+        year: 2023,
+        title: "Connected Devices and Biopsychosocial Health: How Can Technology Facilitate Holistic Healthcare?",
+        link: "https://www.dropbox.com/s/4t41k5pwza5hfei/Connected_Health_Biopsychosocial_2023_paper.pdf",
+        authors: "Sawant, Amit; Parikh, Aarushi",
+        desc: ""
+    },
+    {
+        no: 67,
+        cat: "Presentation",
+        year: 2022,
+        title: "Smart Devices and Smart Clothing: the Future of Health Monitoring",
+        link: "https://www.youtube.com/watch?v=76b52EWT0cw",
+        authors: "Sawant, Amit",
+        desc: `<i>Health Tech 2022-2023 Summit</i> | <a href="https://www.dropbox.com/s/hjz99k32qoc1uuh/HealthTech_2022.pdf" target="_blank"><b>Slides</b></a>`
+    },
+    {
+        no: 66,
+        cat: "Journal",
+        year: 2022,
+        title: "Effectiveness of AI-Powered Passive Remote Patient Monitoring (RPM) on Senior Living Outcomes: A Pilot Study",
+        link: "https://www.dropbox.com/s/91cniuawoup8pzw/HFSL_Clinics_in_Medicine_2022_paper.pdf",
+        authors: "Sawant, Amit; Reed, Americus; Herman, Charles; Futoran, David; Sun, Lori",
+        desc: "<i>Clinics in Medicine 2022</i>"
+    },
+    {
+        no: 65,
+        cat: "Panel Discussion",
+        year: 2022,
+        title: "What Makes a Great Product Manager?",
+        link: "https://www.youtube.com/watch?v=lwHvVHCm384",
+        authors: "Sawant, Amit",
+        desc: "<i>Guest Speaker at ADPList's Product Management Panel</i>"
+    },
+    {
+        no: 64,
+        cat: "Podcast",
+        year: 2022,
+        title: "The Future of Remote Health Monitoring with Dr. Amit Sawant",
+        link: "https://www.youtube.com/watch?v=0lW7VVquXqw",
+        authors: "Sawant, Amit",
+        desc: "<i>Diverse Conversations podcast with Aska Patel</i>"
+    },
+    {
+        no: 63,
+        cat: "Discussion",
+        year: 2022,
+        title: "Are you a data scientist? Exciting opportunity to work in healthcare industry",
+        link: "https://www.youtube.com/watch?v=2fKRykIDyTQ",
+        authors: "Sawant, Amit",
+        desc: "<i>Guest on Menal Bokhari's 10 minutes of Hiring Wisdom</i>"
+    },
+    {
+        no: 62,
+        cat: "Paper",
+        year: 2022,
+        title: "Remote Patient Monitoring (RPM) Analysis",
+        link: "",
+        authors: "Sawant, Amit",
+        desc: `<a href="https://www.dropbox.com/s/2bcoyciaryfie8f/RPM_Market_Overview_2022.pdf" target="_blank"><b>Market Analysis</b></a> | 
+               <a href="https://www.dropbox.com/s/isflajqdd5846hw/RPM_Competitive_Analysis_2022.pdf" target="_blank"><b>Competitive Analysis</b></a>`
+    },
+    {
+        no: 61,
+        cat: "Blog",
+        year: 2022,
+        title: "Get A Sense: Blog Series about aging, technology and healthcare",
+        link: "https://medium.com/get-a-sense",
+        authors: "Sawant, Amit",
+        desc: ""
+    },
+    {
+        no: 60,
+        cat: "Discussion",
+        year: 2022,
+        title: "Is the mHealth Market Reaching Saturation?",
+        link: "https://www.linkedin.com/video/event/urn:li:ugcPost:6894610276692361216/",
+        authors: "Sawant, Amit",
+        desc: `<i>LinkedIn LIVE by Storm3</i> | <a href="https://www.youtube.com/watch?v=L9QHSjNCRP4" target="_blank"><b>YouTube</b></a> | <a href="https://storm3.com/resources/industry-insights/is-the-mhealth-market-reaching-a-saturation-point/" target="_blank"><b>Blog</b></a>`
+    },
+    {
+        no: 59,
+        cat: "Podcast",
+        year: 2021,
+        title: "Remote Patient Monitoring with Dr. Amit Sawant",
+        link: "https://reachtl.org/november-2021/f/remote-patient-monitoring-with-amit-sawant",
+        authors: "Sawant, Amit",
+        desc: `<i>REACH Radio Podcast</i> | <a href="https://www.dropbox.com/scl/fi/1jfrc95qqlpmekjwbsr8l/Reach_Radio_Podcast__Amit_Sawant.mp3?rlkey=f2xbp5mj4qynigz9uc0q9djav&dl=0" target="_blank"><b>Recording</b></a> | <a href="https://www.dropbox.com/scl/fi/xvj38kk7ab5p1fzn9bi13/Reach_Radio_podcast_Nov21_transcript.pdf?rlkey=r76pcph5q4vf4d7ly10rcxvr5&dl=0" target="_blank"><b>Transcript</b></a>`
+    },
+    {
+        no: 58,
+        cat: "Paper",
+        year: 2021,
+        title: "Industry Map: Wearable Healthcare Technology, Remote Patient Monitoring",
+        link: "https://www.dropbox.com/s/knyne450f5yn46g/Wearable_Healthcare_RPM_Industry_Map.pdf",
+        authors: "Sawant, Amit",
+        desc: ""
+    },
+    {
+        no: 57,
+        cat: "Presentation",
+        year: 2021,
+        title: "Improving Quality of Care with AI-powered Remote Patient Monitoring",
+        link: "https://www.youtube.com/watch?v=zbugicYCYC4&t=653s",
+        authors: "Sawant, Amit",
+        desc: `<i>Health Tech 2021-2022 Summit</i> | <a href="https://www.dropbox.com/s/zan8cjmxotzjs6k/HealthTech_2021.pdf" target="_blank"><b>Slides</b></a>`
+    },
+    {
+        no: 56,
+        cat: "Presentation",
+        year: 2021,
+        title: "Lessons learned along my journey from Engineer->Product Manager->Product Leader",
+        link: "https://www.youtube.com/watch?v=64V8F-_xQaA",
+        authors: "Sawant, Amit",
+        desc: `<i>Insights21 Webinar Series at Institute of Product Leadership</i> | <a href="https://www.dropbox.com/s/bi6o8xjor1kq7a9/IPL_Insight21_webinar.pdf" target="_blank"><b>Slides</b></a>`
+    },
+    {
+        no: 55,
+        cat: "Presentation",
+        year: 2021,
+        title: "Somatix: Remote Patient Monitoring Reimagined",
+        link: "https://www.dropbox.com/s/5ran7drekdzzknr/Somatix_HLTH_2021_startup_pitch.pdf?dl=0",
+        authors: "Somatix",
+        desc: "<i>Startup Pitch competition winner at HLTH 2021 (largest conference for Health Innovation)</i>"
+    },
+    {
+        no: 54,
+        cat: "Presentation",
+        year: 2021,
+        title: "How wearable-enabled, AI-powered Remote Patient Monitoring improves the quality of care and reduces costs?",
+        link: "https://www.youtube.com/watch?v=zI9hTeMwYAU",
+        authors: "Sawant, Amit",
+        desc: "<i>AI Guild session at Illuminate-AI</i>"
+    },
+    {
+        no: 53,
+        cat: "Presentation",
+        year: 2021,
+        title: "Growing Into a Better Leader: Dealing with Change",
+        link: "https://www.youtube.com/watch?v=ccXHeJAbiDc&list=PLviHs0aJhWLaW9a2K6vh2egYqepmCvRzw&index=8",
+        authors: "Sawant, Amit; moderated by Broomfield, Sophia",
+        desc: "<i>Fireside chat at Plato Elevate 2021</i>"
+    },
+    {
+        no: 52,
+        cat: "Marketing Collateral",
+        year: 2021,
+        title: "Somatix Overview",
+        link: "https://www.dropbox.com/s/qbgdk50kho38zmd/Somatix%20Overview.pdf",
+        authors: "Somatix Team",
+        desc: ""
+    },
+    {
+        no: 51,
+        cat: "Press Release",
+        year: 2021,
+        title: "Somatix Appoints Technology Veteran Dr. Amit Sawant as Its First Chief Business Development Officer",
+        link: "https://www.newswire.com/news/somatix-appoints-technology-veteran-dr-amit-sawant-as-its-first-chief-21392460",
+        authors: "NewsWire",
+        desc: ""
+    },
+    {
+        no: 50,
+        cat: "Interview",
+        year: 2021,
+        title: "Q&A with Dr. Amit Sawant, Chief Product and Business Officer",
+        link: "https://www.dropbox.com/s/pv8e1vx7z7utxf8/Somatix%20and%20Amit%20Sawant%20-%20032021.mp4",
+        authors: "Somatix Team",
+        desc: ""
+    },
+    {
+        no: 49,
+        cat: "Technology Consulting",
+        year: 2021,
+        title: "Enable Sitike to invest in sustainable technology infrastructure",
+        link: "",
+        authors: "Sawant, Amit",
+        desc: `<i>Sitike Counseling Center</i> | <a href="https://www.dropbox.com/s/wjo599pfazihyas/PennPAC%20Sitike%20Final%20Presentation.pdf" target="_blank"><b>Slides</b></a>`
+    },
+    {
+        no: 48,
+        cat: "Blog",
+        year: 2020,
+        title: "What's New with Google Cloud Platform?",
+        link: "https://medium.com/whats-next-for-cloud-service-providers/whats-new-with-google-cloud-platform-3852e3b3842a",
+        authors: "Sawant, Amit",
+        desc: ""
+    },
+    {
+        no: 47,
+        cat: "Video",
+        year: 2020,
+        title: "Amit Sawant: The SuperHero - A Tribute by his team at Dell Technologies",
+        link: "https://www.youtube.com/watch?v=Bauz7dKGGjY",
+        authors: "Sawant, Amit",
+        desc: "<i>Tribute by Dell Technologies Team</i>"
+    },
+    {
+        no: 46,
+        cat: "Presentation",
+        year: 2020,
+        title: "How to Build Your Personal Brand?",
+        link: "",
+        authors: "Sawant, Amit",
+        desc: `<i>Dress For Success / Dell Technologies</i> | <a href="https://www.dropbox.com/s/vceqe9qg9ht3zr0/Personal_Brand_D4S_2020.pdf" target="_blank"><b>Slides</b></a>`
+    },
+    {
+        no: 45,
+        cat: "Presentation",
+        year: 2019,
+        title: "Introducing Dell EMC PowerProtect DD Series Appliances",
+        link: "",
+        authors: "Sawant, Amit",
+        desc: `<i>Dell Tech Forum, NY 2019</i> | <a href="https://www.dropbox.com/s/f91qk2x29y7brj6/DTF%20NY%20DP%20breakout_final%20v2.pdf" target="_blank"><b>Slides</b></a>`
+    },
+    {
+        no: 44,
+        cat: "Hackathon Project",
+        year: 2019,
+        title: "Money Ballers: Grow Dell EMC Revenue",
+        link: "https://www.dropbox.com/s/tu0w62fugebbflx/DPD_Hackathon_MoneyBallers_2019.mp4",
+        authors: "Sawant, Amit; Idikula, Rachel; Sandireddy, Raja; Subramanian, Shilpa; Herrera, Julio",
+        desc: `<i>1st Prize Winner - Dell Hackathon 2019</i> | <a href="https://www.dropbox.com/s/54tt6gzoek6nelm/MoneyBallers_2019.pdf" target="_blank"><b>Presentation</b></a>`
+    },
+    {
+        no: 43,
+        cat: "Blog",
+        year: 2019,
+        title: "Data Domain OS 6.2: Faster Data Protection and Greater Flexibility",
+        link: "https://blog.dellemc.com/en-us/data-domain-os-6-2-faster-data-protection-expanded-cloud-ecosystem-greater-flexibility/",
+        authors: "Sawant, Amit",
+        desc: "Dell Technologies Blog series (Part 1, 2, 3)"
+    },
+    {
+        no: 42,
+        cat: "Business Strategy Consulting",
+        year: 2017,
+        title: "Public Cloud Security for Palo Alto Networks",
+        link: "",
+        authors: "Sawant, Amit",
+        desc: `<i>The Wharton School</i> | <a href="https://www.dropbox.com/s/l4v01yfmyq1r7yv/NA%20Public%20Cloud.pdf" target="_blank"><b>Slides</b></a>`
+    },
+    {
+        no: 41,
+        cat: "Marketing Strategy",
+        year: 2017,
+        title: "Marketing Strategy for Akron Biotech (Cell Therapy)",
+        link: "",
+        authors: "Sawant, Amit",
+        desc: `<i>Akron Biotech</i> | <a href="https://www.dropbox.com/s/4r92nbcqszh0z2k/Akron%20Biotech%20-%20Marketing%20Strategy.pdf" target="_blank"><b>Slides</b></a>`
+    },
+    {
+        no: 40,
+        cat: "Product Design",
+        year: 2017,
+        title: "StirMagic: The Automated Self-Stirrer",
+        link: "https://www.dropbox.com/s/0gqn8yajmr1pbao/StirMagic%20infomercial%20v4.mp4",
+        authors: "Sawant, Amit",
+        desc: `<i>The Wharton School</i> | <a href="https://www.dropbox.com/s/ezkk9lwcp6bbgij/StirMagic_1pager_APS%20v2.pdf" target="_blank"><b>Info Sheet</b></a>`
+    },
+    {
+        no: 39,
+        cat: "Product Design",
+        year: 2017,
+        title: "Points Bay: Get the most out of your Loyalty Points",
+        link: "",
+        authors: "Sawant, Amit",
+        desc: `<i>The Wharton School</i> | <a href="https://www.dropbox.com/s/khk72kz7fapmuty/PointsBay_Product_Design.pdf" target="_blank"><b>Slides</b></a>`
+    },
+    {
+        no: 38,
+        cat: "Video",
+        year: 2015,
+        title: "SteelFusion: Instant Provisioning and Recovery",
+        link: "https://www.dropbox.com/s/023zkv6i081ymxd/Instant_Provisioning_audio.mp4",
+        authors: "Sawant, Amit",
+        desc: "Riverbed Technology Video Series"
+    },
+    {
+        no: 37,
+        cat: "White Paper",
+        year: 2015,
+        title: "Orchestrating a Successful Strategy for Ideal Branch Converged Infrastructure",
+        link: "https://www.dropbox.com/s/tyr1zhigzqksrlh/Orchestrating_a_Successful_Strategy_for_Ideal_Branch_Converged_Infrastructure_2015.pdf",
+        authors: "Sawant, Amit",
+        desc: "<i>Riverbed Technology</i>"
+    },
+    {
+        no: 36,
+        cat: "Solution Brief",
+        year: 2015,
+        title: "Rethink Branch IT, Think Zero Branch IT",
+        link: "https://www.dropbox.com/s/8987him12f1u21j/SteelFusion_Solution_Brief_KG041615.pdf",
+        authors: "Sawant, Amit",
+        desc: "<i>Riverbed Technology</i>"
+    },
+    {
+        no: 35,
+        cat: "Infographic",
+        year: 2013,
+        title: "NetApp's Data Storage Play at Super Bowl XLVII",
+        link: "https://www.dropbox.com/s/le46frpwo2y3hsk/SuperBowl_47_2013.pdf",
+        authors: "Sawant, Amit",
+        desc: "<i>NetApp</i>"
+    },
+    {
+        no: 34,
+        cat: "Video",
+        year: 2013,
+        title: "Data Protection with Manageability and Visualization tools",
+        link: "https://www.dropbox.com/sh/oo982ksa8djeftu/AABELL9yN1sLA0qRmffo-uAxa",
+        authors: "Sawant, Amit",
+        desc: "<i>NetApp</i>"
+    },
+    {
+        no: 33,
+        cat: "Journal",
+        year: 2012,
+        title: "On the Limits of Resolution and Visual Angle in Visualization",
+        link: "https://www.dropbox.com/s/1hjimafoi9p9en0/TAP_2012_paper.pdf",
+        authors: "Sawant, Amit; Healey, Christopher",
+        desc: `<i>TAP 2012</i> | <a href="https://www.dropbox.com/s/pdnaan7m4287qte/SH_2012.txt" target="_blank"><b>BibTex</b></a>`
+    },
+    {
+        no: 32,
+        cat: "Paper",
+        year: 2011,
+        title: "A Visualization Approach Towards Analyzing and Correlating FORTUNE 100 Stocks",
+        link: "https://www.dropbox.com/s/j0ua1wb1kpnia5h/ICADABAI_2011_paper.pdf",
+        authors: "Sawant, Amit",
+        desc: `<i>ICADABAI 2011</i> | <a href="https://www.dropbox.com/s/g9sxnr4bbr6srtq/ICADABAI_2011_paper_slides.pdf" target="_blank"><b>Slides</b></a> | <a href="https://dl.dropboxusercontent.com/u/40701920/Papers/sawant_BibTex/S_2011.txt" target="_blank"><b>BibTex</b></a>`
+    },
+    {
+        no: 31,
+        cat: "Paper",
+        year: 2010,
+        title: "GradeViz: Interactive Visual Representation of Student Grades",
+        link: "https://www.dropbox.com/s/eoksw3p2nx5gcsi/FECS_2010_paper.pdf",
+        authors: "Sawant, Amit",
+        desc: `<i>FECS 2010</i> | <a href="https://www.dropbox.com/s/wwhjsuhtqkv41be/S_2010.txt" target="_blank"><b>BibTex</b></a>`
+    },
+    {
+        no: 30,
+        cat: "Presentation",
+        year: 2009,
+        title: "Examples of Multi-Dimensional Visualization",
+        link: "https://www.dropbox.com/s/edctktvfylr0irs/CMG_2009_presentation2_abstract.pdf.pdf",
+        authors: "Sawant, Amit",
+        desc: `<i>Fall 2009 Southern CMG</i> | <a href="https://www.dropbox.com/s/qidb3m0ltyyxcpi/CMG_2009_presentation2_slides.pdf" target="_blank"><b>Slides</b></a>`
+    },
+    {
+        no: 29,
+        cat: "Paper",
+        year: 2009,
+        title: "StockViz: Analyzing Trend of Stocks in Auto, Oil, and Tech",
+        link: "https://www.dropbox.com/s/5n73jxrpdnrl3hi/MSV_2009_paper.pdf",
+        authors: "Sawant, Amit",
+        desc: `<i>MSV 2009</i> | <a href="https://www.dropbox.com/s/4su6hmep72jahbo/S_2009.txt" target="_blank"><b>BibTex</b></a>`
+    },
+    {
+        no: 28,
+        cat: "Presentation",
+        year: 2009,
+        title: "Information Visualization: A From 30,000 Feet",
+        link: "",
+        authors: "Sawant, Amit",
+        desc: "<i>Spring 2009 Southern CMG Presentation</i>"
+    },
+    {
+        no: 27,
+        cat: "Journal",
+        year: 2009,
+        title: "AmazonViz: Visualizing Amazon.com Purchase Orders",
+        link: "https://www.dropbox.com/s/sga3pkqqvqvvce8/crossroads_amazonviz_2009_paper.pdf",
+        authors: "Sawant, Amit; Healey, Christopher; Chen, Dongfeng; Chirkova, Rada",
+        desc: `<i>Crossroads, Spring 2009</i> | <a href="https://www.dropbox.com/s/mkg2xkvixq5uyl0/SHCC_2009.txt" target="_blank"><b>BibTex</b></a>`
+    },
+    {
+        no: 26,
+        cat: "Paper",
+        year: 2008,
+        title: "GraphRun: Visual Analysis of Performance Workload Metrics on a Storage Server",
+        link: "https://www.dropbox.com/s/c773rdwzpzl3yxp/CMG_2008_paper.pdf",
+        authors: "Sawant, Amit; Larson, Phil",
+        desc: `<i>CMG 2008</i> | <a href="https://www.dropbox.com/s/j2kyrszjr6tr5p9/CMG_2008_paper_slides.pdf" target="_blank"><b>Slides</b></a> | <a href="https://www.dropbox.com/s/msgtvoa92cokyis/SL_2008.txt" target="_blank"><b>BibTex</b></a>`
+    },
+    {
+        no: 25,
+        cat: "Journal",
+        year: 2008,
+        title: "MultiVizArch: Multiple Graphical Layouts for Visualizing Software Architecture",
+        link: "https://www.dropbox.com/s/7fthf2i9awy7gzi/crossroads_multivizarch_2008_paper.pdf",
+        authors: "Sawant, Amit; Bali, Naveen",
+        desc: `<i>Crossroads, Spring 2008</i> | <a href="https://www.dropbox.com/s/5hz876dj8o1ftxp/SB_2008.txt" target="_blank"><b>BibTex</b></a>`
+    },
+    {
+        no: 24,
+        cat: "Paper",
+        year: 2008,
+        title: "Visualizing Multidimensional Query Results Using Animation",
+        link: "https://www.dropbox.com/s/el8ayrlffmfmmxr/VDA_2008_paper.pdf",
+        authors: "Sawant, Amit; Healey, Christopher",
+        desc: `<i>VDA 2008</i> | <a href="https://www.dropbox.com/s/2yncgb6y7kuf6le/VDA_2008_paper_slides.pdf" target="_blank"><b>Slides</b></a> | <a href="https://www.dropbox.com/s/qkk1da617eiqlhh/SH_2008.txt" target="_blank"><b>BibTex</b></a>`
+    },
+    {
+        no: 23,
+        cat: "Paper",
+        year: 2007,
+        title: "ChipViz: Visualizing Memory Chip Test Data",
+        link: "https://www.dropbox.com/s/7p4x2mp1jzsphra/ISVC_2007_paper.pdf",
+        authors: "Sawant, Amit; Raina, Ravi; Healey, Christopher",
+        desc: `<i>ISVC 2007</i> | <a href="https://www.dropbox.com/s/5w88wwcmdxho48s/SRH_2007.txt" target="_blank"><b>BibTex</b></a>`
+    },
+    {
+        no: 22,
+        cat: "Journal",
+        year: 2007,
+        title: "FlowViz: Visualization for the World Around You",
+        link: "https://www.dropbox.com/s/3jw8uf1kr3rvyiq/crossroads_flowviz_2007_paper.pdf",
+        authors: "Sawant, Amit",
+        desc: `<i>Crossroads, Spring 2007</i> | <a href="https://www.dropbox.com/s/9v6v7n6v5n6v5n6/Saw_2007.txt" target="_blank"><b>BibTex</b></a>`
+    },
+    {
+        no: 21,
+        cat: "Poster",
+        year: 2007,
+        title: "Level-of-Detail Visualization of Network Environments",
+        link: "https://www.dropbox.com/s/ff9gzsranaole16/CACC_2007_poster.pdf",
+        authors: "Sawant, Amit; Healey, Christopher",
+        desc: `<i>CACC Research Review, North Carolina State University</i>`
+    },
+    {
+        no: 20,
+        cat: "Poster",
+        year: 2007,
+        title: "Visualization of Astrophysics Flow Data",
+        link: "https://www.dropbox.com/s/336jgta3vc828o5/nc_opt_ed_2007_poster.pdf",
+        authors: "Sawant, Amit; Healey, Christopher",
+        desc: `<i>6th Annual North Carolina OPT-ED Alliance Day 2007</i> | <b>Slides</b>: <a href='https://www.dropbox.com/s/vv0lmfmp63sagul/nc_opt_ed_2006_poster_slides.ppt'>PPT</a>, <a href='https://www.dropbox.com/s/336jgta3vc828o5/nc_opt_ed_2007_poster.pdf'>PDF</a>`
+    },
+    {
+        no: 19,
+        cat: "Presentation",
+        year: 2007,
+        title: "Basic Fundamentals of Visualization",
+        link: "https://www.dropbox.com/s/p2k1howwgb3b5qe/nc_opt_ed_2007_presentation_slides.pdf",
+        authors: "Sawant, Amit",
+        desc: `<i>6th Annual North Carolina OPT-ED Alliance Day 2007</i> | <b>Slides</b>: <a href='https://www.dropbox.com/s/9lqhqds6h4fkkcz/nc_opt_ed_2007_presentation_slides.ppt'>PPT</a>, <a href='https://www.dropbox.com/s/p2k1howwgb3b5qe/nc_opt_ed_2007_presentation_slides.pdf'>PDF</a>`
+    },
+    {
+        no: 18,
+        cat: "Tool Demonstration",
+        year: 2007,
+        title: "SoftArchViz: A Software Architecture Visualization Tool",
+        link: "https://www.dropbox.com/s/7au6qtdmw9sxe9b/VISSOFT_2007_tool_demo.pdf",
+        authors: "Sawant, Amit; Bali, Naveen",
+        desc: `<i>VISSOFT 2007</i> | <b>Slides</b>: <a href='https://www.dropbox.com/s/9afg5oxrkijd3i1/VISSOFT_2007_tooldemo_slides.ppt'>PPT</a>, <a href='https://www.dropbox.com/s/y31i6cr5w1k7ict/VISSOFT_2007_tooldemo_slides.pdf'>PDF</a> | <a href='https://www.dropbox.com/s/g731enotp607liv/SB1_2007.txt'><b>BibTex</b></a>`
+    },
+    {
+        no: 17,
+        cat: "Paper",
+        year: 2007,
+        title: "DiffArchViz: A Tool to Visualize Correspondence Between Multiple Representations of a Software Architecture",
+        link: "https://www.dropbox.com/s/ts2bc01j41z05c8/VISSOFT_2007_paper.pdf",
+        authors: "Sawant, Amit; Bali, Naveen",
+        desc: `<i>VISSOFT 2007</i> | <b>Slides</b>: <a href='https://www.dropbox.com/s/o5rcc0z4kafk2ud/VISSOFT_2007_paper_slides.ppt'>PPT</a>, <a href='https://www.dropbox.com/s/c3lck4hrcvph1ws/VISSOFT_2007_paper_slides.pdf'>PDF</a> | <a href='https://www.dropbox.com/s/z99xgsq1xky6prq/SB2_2007.txt'><b>BibTex</b></a>`
+    },
+    {
+        no: 16,
+        cat: "Paper",
+        year: 2007,
+        title: "SoftArchViz: An Automated Approach to Visualizing Software Architectures",
+        link: "https://www.dropbox.com/s/75hjmxz27lle1dk/MSV_2007_paper.pdf",
+        authors: "Bali, Naveen; Sawant, Amit",
+        desc: `<i>MSV 2007</i> | <b>Slides</b>: <a href='https://www.dropbox.com/s/nok0pt4tf0rhxhm/MS_thesis_2003_slides.ppt'>PPT</a>, <a href='https://www.dropbox.com/s/urfvw8zs6cx8lc0/MSV_2007_paper_slides.pdf'>PDF</a> | <a href='https://www.dropbox.com/s/2j4xdpxop9c6kef/BS_2007.txt'><b>BibTex</b></a>`
+    },
+    {
+        no: 15,
+        cat: "Presentation",
+        year: 2007,
+        title: "Visualization of Data ONTAP's Architecture",
+        link: "https://www.dropbox.com/s/qug77b4hf76qotv/NetApp_2007_techtalk.ppt",
+        authors: "Bali, Naveen; Sawant, Amit",
+        desc: `<i>Tech Talk at NetApp, RTP</i> | <b>Slides</b>: <a href='https://www.dropbox.com/s/qug77b4hf76qotv/NetApp_2007_techtalk.ppt'>PPT</a>`
+    },
+    {
+        no: 14,
+        cat: "Presentation",
+        year: 2007,
+        title: "Visualizing Storage Server Performance Data using PerfViz",
+        link: "https://www.dropbox.com/s/6i00691xjuv4rlz/Spring_2007_Seminar_slides.pdf",
+        authors: "Sawant, Amit; Vanninen, Matti; Healey, Christopher",
+        desc: `<i>ECE GSA Spring Seminar, North Carolina State University</i> | <b>Slides</b>: <a href='https://www.dropbox.com/s/qvho56uru0cbz21/Spring_2007_Seminar_slides.ppt'>PPT</a>, <a href='https://www.dropbox.com/s/6i00691xjuv4rlz/Spring_2007_Seminar_slides.pdf'>PDF</a>`
+    },
+    {
+        no: 13,
+        cat: "Tutorial",
+        year: 2007,
+        title: "Demystifying Data Using Visualization Techniques",
+        link: "https://www.dropbox.com/s/lg0s4f7div7nu8g/CarolinaCon_2007_talk_abstract.pdf",
+        authors: "Sawant, Amit",
+        desc: `<i>CarolinaCon 2007</i> | <b>Slides</b>: <a href='https://www.dropbox.com/s/i8qg4ldoo131ep3/CarolinaCon_2007_tutorial_slides.ppt'>PPT</a>, <a href='https://www.dropbox.com/s/s50c9dyhs8x0pzq/CarolinaCon_2007_tutorial_slides.pdf'>PDF</a>`
+    },
+    {
+        no: 12,
+        cat: "Journal",
+        year: 2007,
+        title: "Need for Perceptual Display Hierarchies in Visualization",
+        link: "https://www.dropbox.com/s/1n8oxiczapcr7mt/crossroads_display_hierarchy_2007_paper.pdf",
+        authors: "Sawant, Amit; Healey, Christopher",
+        desc: `<i>Crossroads, Computer Graphics, Spring 2007</i> | <a href='https://www.dropbox.com/s/bvuu9pdeffpbrru/SH1_2007.txt'><b>BibTex</b></a>`
+    },
+    {
+        no: 11,
+        cat: "Paper",
+        year: 2007,
+        title: "PerfViz: A Visualization Tool for Analyzing, Exploring, and Comparing Storage Controller Performance Data",
+        link: "https://www.dropbox.com/s/0sd6goh0jpab7w3/VDA_2007_paper.pdf",
+        authors: "Sawant, Amit; Vanninen, Matti; Healey, Christopher",
+        desc: `<i>VDA 2007</i> | <b>Slides</b>: <a href='https://www.dropbox.com/s/5mh5mz9y7zsw1nv/VDA_2007_paper_slides.ppt'>PPT</a>, <a href='https://www.dropbox.com/s/94drqxharuey2p6/VDA_2007_paper_slides.pdf'>PDF</a> | <a href='https://www.dropbox.com/s/lqcmdt3t6jxovre/SVH_2007.txt'><b>BibTex</b></a>`
+    },
+    {
+        no: 10,
+        cat: "Poster",
+        year: 2006,
+        title: "Visualization of Storage Controller Performance Data",
+        link: "https://www.dropbox.com/s/45122l2pq8kqo36/SC_2006_poster_abstract.pdf",
+        authors: "Sawant, Amit; Vanninen, Matti",
+        desc: `<i>SC 2006</i> | <a href='https://www.dropbox.com/s/fg6gfjyjqfbkj9t/SC_2006_poster.pdf'>Poster</a> | <a href='https://www.dropbox.com/s/no3nrdqoj9qkvt3/SV_2006.txt'><b>BibTex</b></a>`
+    },
+    {
+        no: 9,
+        cat: "Poster",
+        year: 2006,
+        title: "Visualizing Abstract Data Using Animation",
+        link: "https://www.dropbox.com/s/f8eqk0fc8c8g8mz/Vis_2006_poster_abstract.pdf",
+        authors: "Sawant, Amit; Healey, Christopher",
+        desc: `<i>Visualization 2006</i> | <a href='https://www.dropbox.com/s/u1dwtv4ivir4luv/Vis_2006_poster.ppt'>Poster</a> | <a href='https://www.dropbox.com/s/gfpmgjqn2vrmq19/Vis_poster_2006.mov'>Movie</a> | <a href='https://www.dropbox.com/s/stb02skdq3xvf4y/SH_2006.txt'><b>BibTex</b></a>`
+    },
+    {
+        no: 8,
+        cat: "Presentation",
+        year: 2006,
+        title: "Visualization - A Bird's Eye View",
+        link: "https://www.dropbox.com/s/27n1eehj3ztq7xv/nc_opt_ed_2006_poster_abstract.pdf",
+        authors: "Sawant, Amit",
+        desc: `<i>5th Annual North Carolina OPT-ED Alliance Day 2006</i> | <b>Slides</b>: <a href='https://www.dropbox.com/s/vv0lmfmp63sagul/nc_opt_ed_2006_poster_slides.ppt'>PPT</a>`
+    },
+    {
+        no: 7,
+        cat: "Poster",
+        year: 2006,
+        title: "Visualizing Network Data and Environments",
+        link: "",
+        authors: "Sawant, Amit; Healey, Christopher",
+        desc: `<i>CACC Research Review, North Carolina State University</i> | <a href='https://www.dropbox.com/s/8xhxgv3z4knkn28/CACC_2006_poster1.pdf'>Poster1</a>, <a href='https://www.dropbox.com/s/7tyypau6cwczz2t/CACC_2006_poster2.pdf'>Poster2</a>`
+    },
+    {
+        no: 6,
+        cat: "Journal",
+        year: 2005,
+        title: "Designing a Visualization Framework for Multidimensional Data",
+        link: "https://www.dropbox.com/s/mut5qh4dll5aya0/CGA_2005_paper.pdf",
+        authors: "Dennis, B. M.; Kocherlakota, S. M.; Sawant, A. P.; Tateosian, L. G.; Healey, C. G.",
+        desc: `<i>CG&A (Visualization Viewpoints)</i> | <a href='https://www.dropbox.com/s/d93tooyfk210nhv/DKSTH_2005.txt'><b>BibTex</b></a>`
+    },
+    {
+        no: 5,
+        cat: "Report",
+        year: 2005,
+        title: "A Survey of Display Device Properties and Visual Acuity for Visualization",
+        link: "https://www.dropbox.com/s/1z82zgrvcfysr1j/TR-2005-32.pdf",
+        authors: "Sawant, Amit; Healey, Christopher",
+        desc: `<i>Technical Report TR-2005-32, 2005</i>`
+    },
+    {
+        no: 4,
+        cat: "Dissertation",
+        year: 2007,
+        title: "Perceptual Display Hierarchies for Visualization",
+        link: "https://www.dropbox.com/s/cawfqwthttqarok/PhD_dissertation_2007.pdf",
+        authors: "Sawant, Amit",
+        desc: `<i>Ph.D. Final Oral Exam</i> | <b>Slides</b>: <a href='https://www.dropbox.com/s/2gfytfsn0grh3dx/PhD_dissertation_2007_slides.ppt'>PPT</a>, <a href='https://www.dropbox.com/s/qliaf3zsfs9rjjg/PhD_dissertation_2007_slides.pdf'>PDF</a> | <a href='https://www.dropbox.com/s/g8nivn62ktwxqzt/Saw_2007.txt'><b>BibTex</b></a> | Videos: <a href='https://www.dropbox.com/s/dvfbojyet9bghzi/flicker.avi'>Flicker</a>, <a href='https://www.dropbox.com/s/ktgdk9gqi3sy542/direction.avi'>Direction</a>`
+    },
+    {
+        no: 3,
+        cat: "Paper",
+        year: 2006,
+        title: "Perceptual Display Hierarchies for Visualization (Prelim)",
+        link: "https://www.dropbox.com/s/tv692jtfuuixbft/csc890_oral_prelim_2006.pdf",
+        authors: "Sawant, Amit",
+        desc: `<i>Ph.D. Oral Prelim Exam</i> | <b>Slides</b>: <a href='https://www.dropbox.com/s/zwd2oijr4d7tifx/csc890_oral_prelim_2006_slides.ppt'>PPT</a>, <a href='https://www.dropbox.com/s/zaf32h1266q54fs/csc890_oral_prelim_2006_slides.pdf'>PDF</a> | Videos: <a href='https://www.dropbox.com/s/dvfbojyet9bghzi/flicker.avi'>Flicker</a>, <a href='https://www.dropbox.com/s/ktgdk9gqi3sy542/direction.avi'>Direction</a>`
+    },
+    {
+        no: 2,
+        cat: "Paper",
+        year: 2005,
+        title: "A Survey of Display Device Properties and Visual Acuity for Visualization",
+        link: "https://www.dropbox.com/s/pz864rtv4lvz8nw/csc890_written_qual_2005.pdf",
+        authors: "Sawant, Amit",
+        desc: `<i>Ph.D. Written Prelim Exam</i> | <b>Slides</b>: <a href='https://www.dropbox.com/s/ocx437nptp32po3/csc890_written_qual_2005_slides.ppt'>PPT</a> | Videos: <a href='https://www.dropbox.com/s/vnz6tek0th6gcgz/animate.mov'>MovieViz</a>, <a href='https://www.dropbox.com/s/0w4vziwgnu1rbsj/motion.mov'>Motion</a>`
+    },
+    {
+        no: 1,
+        cat: "Thesis",
+        year: 2003,
+        title: "Dynamic Visualization of the Relationship Between Multiple Representations of an Abstract Information Space",
+        link: "https://www.dropbox.com/s/6v2bfl24sjo4uv1/MS_thesis_2003.pdf",
+        authors: "Sawant, Amit",
+        desc: `<i>Master's thesis</i> | <b>Slides</b>: <a href='https://www.dropbox.com/s/nok0pt4tf0rhxhm/MS_thesis_2003_slides.ppt'>PPT</a>, <a href='https://www.dropbox.com/s/22ov2aol6pcs3gg/MS_thesis_2003_slides.pdf'>PDF</a> | <a href='https://www.dropbox.com/s/nw0h1ci8ahf52ma/Saw_2003.txt'><b>BibTex</b></a>`
+    }
+];
