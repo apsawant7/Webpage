@@ -383,3 +383,13 @@ header .brand q{color:var(--ink);font-weight:500}
 @media(max-width:600px){.ways{grid-template-columns:minmax(0,1fr)}}
 .open{margin-top:16px;padding:12px 16px;background:var(--mist);border-left:3px solid var(--bronze);max-width:76ch}
 .open b{font-weight:600}
+
+/* Named quotes, one-paragraph bio, section links */
+.big cite b,.six cite b{display:block;color:var(--ink);font-weight:600;font-size:15px}
+.bio.single{display:block}.bio.single p{max-width:90ch}
+.big.small{border:0;margin-top:0}.big.small p{font-size:clamp(18px,1.6vw,21px);letter-spacing:-.02em}
+#consulting,#roles,#topics{scroll-margin-top:70px}
+.jump{flex-wrap:wrap;gap:8px;margin-top:20px}
+.jump a{padding:6px 14px;border:1px solid var(--line);border-radius:99px;color:var(--ink);font-weight:500}
+.jump a:hover{border-color:var(--bronze-ink)}
+#coaching{scroll-margin-top:70px}
