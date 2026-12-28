@@ -319,7 +319,7 @@ const items = [
         title: "Marketing Strategy for Akron Biotech (Cell Therapy)",
         link: "",
         authors: "Sawant, Amit",
-        desc: `<i>Akron Biotech</i> | <a href="https://www.dropbox.com/s/4r92nbcqszh0z2k/Akron%20Biotech%20-%20Marketing%20Strategy.pdf" target="_blank"><b>Slides</b></a>`
+        desc: `<i>Akron Biotech</i>`
     },
     {
         no: 40,

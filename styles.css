@@ -434,7 +434,6 @@ header .brand q{color:var(--ink);font-weight:500}
 @media(max-width:600px){.proj{grid-template-columns:minmax(0,1fr);gap:16px}.tease{align-items:flex-start}}
 
 /* Consulting projects on the home page */
-#projects{border-top:1px solid var(--line)}
 .jobs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 32px;margin-top:20px}
 .jobs article{border-top:2px solid var(--ink);padding-top:14px}
 .jobs .who{color:var(--soft);font-size:14.5px}
