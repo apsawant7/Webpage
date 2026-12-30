@@ -13,6 +13,12 @@
     if(a.href.indexOf('calendly.com')>-1) gtag('event','book_call_click',{page:location.pathname});
     if(a.href.indexOf('mailto:')===0) gtag('event','email_click',{page:location.pathname});
   });
+  // Phone menu: close it after a choice, a tap outside it, or the Escape key
+  var menu=document.querySelector('.menu');
+  if(menu){
+    document.addEventListener('click',function(e){ if(menu.open&&(e.target.closest('.menu nav a')||!e.target.closest('.menu'))) menu.open=false; });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape') menu.open=false; });
+  }
   document.querySelectorAll('[data-copy]').forEach(function(b){
     b.addEventListener('click',function(){
       navigator.clipboard.writeText(b.dataset.copy).then(function(){b.textContent='Copied';},function(){b.textContent=b.dataset.copy;});
